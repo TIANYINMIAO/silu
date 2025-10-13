@@ -1,0 +1,9 @@
+<view class="index">
+    <view class="head">
+        <view class="title">大明宫遗址</view>
+        <view class="desc">大明宫是唐代长安城内最大的宫殿建筑群，也是中国古代宫廷建筑的代表之一。它始建于唐太宗李世民时期，曾是唐朝的政治、经济和文化中心。
+大明宫遗址展示了唐代的宫廷建筑风格和皇家生活，游客可以在遗址中感受到唐代盛世的繁荣和辉煌。</view>
+
+        <canvas canvas-id="lineCanvas" disable-scroll="true" class="canvas" bindtouchstart="touchHandler"></canvas>
+            </view>
+</view>

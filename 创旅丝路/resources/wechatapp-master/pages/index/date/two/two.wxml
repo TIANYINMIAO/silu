@@ -1,0 +1,8 @@
+<view class="index">
+    <view class="head">
+        <view class="title">大雁塔</view>
+        <view class="desc">大雁塔是中国著名的古代建筑之一，是唐代高僧玄奘为保存从印度带回的佛经而修建的佛塔，也是丝绸之路上的重要地标之一。大雁塔始建于唐贞观年间（公元627年），原为五层，后来经过数次扩建，目前为七层，高约64.5米。
+大雁塔是中国佛教的象征之一，是中外文化交流的重要纪念物。登上大雁塔，可以一览西安的全景，尤其在夜晚时分，塔上灯火辉煌，璀璨夺目。</view>
+        <view><canvas canvas-id="lineCanvas" disable-scroll="true" class="canvas" bindtouchstart="touchHandler"></canvas></view>
+    </view>
+</view>

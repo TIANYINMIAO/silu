@@ -1,0 +1,11 @@
+<view class="index">
+    <view class="head">
+        <view class="title">创旅丝路</view>
+        
+    </view>
+    
+    <view class="head">
+        <view class="title">信息来源:</view>
+        <view class="desc">百度百科https://baike.baidu.com/item/%E4%B8%9D%E7%BB%B8%E4%B9%8B%E8%B7%AF/434?fr=ge_ala</view>
+    </view>
+</view>

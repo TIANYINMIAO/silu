@@ -1,0 +1,9 @@
+<view class="index">
+    <view class="head">
+        <view class="title">西安古城墙</view>
+        <view class="desc">西安古城墙建于明代，全长约14公里，城墙高约12米，顶部宽约12米，是中国保存最完整、规模最宏大的古城墙之一。
+游客可以登上城墙，俯瞰西安市区的全景，感受古城文化的魅力。夜晚时分，城墙灯光璀璨，别有一番风情。</view>
+
+        <canvas canvas-id="lineCanvas" disable-scroll="true" class="canvas" bindtouchstart="touchHandler"></canvas>
+            </view>
+</view>

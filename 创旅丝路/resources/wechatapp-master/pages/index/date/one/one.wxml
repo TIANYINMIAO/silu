@@ -1,0 +1,10 @@
+<view class="index">
+    <view class="head">
+        <view class="title">兵马俑</view>
+        <view class="desc">
+        兵马俑是中国古代秦始皇陵的陪葬品之一，被誉为世界第八大奇迹。它是秦始皇统一中国后为巩固统治而修建的，每一个兵马俑都是独一无二的，形态各异，栩栩如生，展示了古代军事文化的精髓。
+        兵马俑数量众多，规模宏大，反映了秦代的军事制度和手工业水平，对于研究中国古代军事史和艺术史具有重要意义。</view>
+
+        <view><canvas canvas-id="lineCanvas" disable-scroll="true" class="canvas" bindtouchstart="touchHandler"></canvas></view>
+            </view>
+</view>

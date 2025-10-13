@@ -1,0 +1,1267 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+  <meta name="renderer" content="webkit">
+  <meta name="author" content="www.fractal-technology.com">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="format-detection" content="telephone=no,email=no,adress=no">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+
+  <meta name="keywords" content="创旅丝路" />
+  <meta name="description" content="创旅丝路" />
+
+  <title>创旅丝路</title>
+  <link rel="stylesheet" type="text/css" href="Public/static/themes/css/jquery.mCustomScrollbar.css">
+  <link rel="stylesheet" type="text/css" href="Public/static/themes/css/jquery.fullPage.css">
+  <link rel="stylesheet" type="text/css" href="Public/static/themes/css/video-js.css">
+  <link rel="stylesheet" type="text/css" href="Public/static/themes/css/global.css">
+  <link rel="stylesheet" type="text/css" href="Public/static/themes/css/flex.css">
+  <link rel="stylesheet" type="text/css" href="Public/static/themes/css/page.css">
+  <link rel="stylesheet" type="text/css" href="Public/static/themes/css/lyc.css">
+  <link rel="stylesheet" href="Public/static/themes/css/jjl.css">
+  <script src="Public/static/themes/js/plugs/jquery.min.js"></script>
+  <script src="Public/static/themes/js/plugs/social-share.min.js"></script>
+  <script src="Public/static/themes/js/plugs/jquery.fullPage.min.js"></script>
+  <script src="Public/static/themes/js/plugs/jquery.placeholder.min.js"></script>
+  <script src="Public/static/themes/js/plugs/jquery.ba-throttle-debounce.min.js"></script>
+  <script src="Public/static/themes/js/plugs/jquery.mCustomScrollbar.concat.min.js"></script>
+  <script src="Public/static/themes/js/plugs/imagesloaded.pkgd.min_v3.2.0.js"></script>
+  <script src="Public/static/themes/js/plugs/masonry.pkgd.min.js"></script>
+  <script src="Public/static/themes/js/plugs/TweenMax.min.js"></script>
+  <script src="Public/static/themes/js/plugs/video.js"></script>
+  <script src="Public/static/themes/js/plugs/slick.js"></script>
+  <script src="Public/static/themes/js/plugs/xRoll.js"></script>
+  <script src="Public/static/themes/js/global.js"></script>
+  <script src="Public/static/themes/js/plugs/audio.js"></script>
+  <script src="Public/static/themes/laydate/laydate.js"></script>
+  <script type="text/javascript" src="../foundertype/webfont/js/ftfont-init.js"></script>
+  <!--  &lt;!&ndash;[if lt IE 9]>-->
+  <!--  <script src="Public/static/themes/js/plugs/html5shiv.min.js"></script>-->
+  <!--  <script src="Public/static/themes/js/plugs/respond.min.js"></script>-->
+  <!--  <![endif]&ndash;&gt;-->
+  <script type="text/javascript">
+    $(function(){
+      $('.kf_search').focus(function(){
+        var placeholder = $(this).attr('placeholder');
+        var title_key = $(this).attr('title_key') ? $(this).attr('title_key') : '关键词';
+        if( placeholder == title_key || placeholder == 'search...' ){
+          $(this).attr('placeholder', '');
+        }else{
+          var val = $(this).val();
+          if (val == title_key || val == 'search...') {
+            $(this).val('');
+          }
+
+        }
+      });
+
+      $('.kf_search').blur(function(){
+        var val = $(this).val();
+        if( val == '' ){
+          if ( $(this).hasClass('kkword') ) {
+            $(this).val('search...');
+          }else{
+            var title_key = $(this).attr('title_key') ? $(this).attr('title_key') : '关键词';
+            $(this).attr('placeholder', title_key);
+          }
+
+        }
+      });
+    });
+  </script>
+</head>
+<body class="fp-viewing-3">
+
+<script>
+  $(function(){
+    $('.x-header .widget-area-edit-title,.x-header .widget-area-notice').remove();
+    $('.sidebar .widget-area-edit-bg,.sidebar .widget-area-edit-title').remove();
+    $('.x-footer .widget-area-edit-bg,.x-footer .widget-area-edit-title').remove();
+    $('.rightNav .widget-area-edit-bg,.rightNav .widget-area-edit-title').remove();
+    $('.x-footer div,.x-footer span').removeClass('widget-area').find('.widget-area-edit,.widget-area-notice').remove();
+    $('.sidebar div,.x-footer span').removeClass('widget-area').find('.widget-area-edit,.widget-area-notice').remove();
+  });
+
+</script>
+
+<style>
+  .x-header .widget-area-edit{display:none!important;}
+</style>
+<style>
+  .empty-data{ width:100%; font-size:25px; padding-top:8%; padding-bottom:8%; text-align: center;}
+  a{color:inherit;}
+</style>
+<div class="sidebar x-show">
+  <div><div class="sb-item">
+    <a  href="./news_2.html"  >
+      <div class="box">
+        <div class="ico"><img src="Uploads/Picture/2018/11/01/s5bdabd3fa22ca.png" alt=""></div>
+        <div class="txt middle"><div class="middle-cont">通知<br />
+          公告</div></div>
+      </div>
+    </a>
+  </div>
+    <div class="sb-item">
+      <a  href="../backend/page/login/login.html"  >
+        <div class="box">
+          <div class="ico"><img src="Uploads/Picture/2018/11/01/s5bdabd8ad3ba5.png" alt=""></div>
+          <div class="txt middle"><div class="middle-cont">登录<br />
+            </div></div>
+        </div>
+      </a>
+    </div>
+    <div class="sb-item">
+      <a  href="./tuji_list.html"  >
+        <div class="box">
+          <div class="ico"><img src="Uploads/Picture/2018/11/01/s5bdabda3e0b89.png" alt=""></div>
+          <div class="txt middle"><div class="middle-cont">图集</div></div>
+        </div>
+      </a>
+    </div>
+    <div class="sb-item">
+      <a  href="./video.html"  >
+        <div class="box">
+          <div class="ico"><img src="Uploads/Picture/2018/11/01/s5bdabdbca4f5a.png" alt=""></div>
+          <div class="txt middle"><div class="middle-cont">视频</div></div>
+        </div>
+      </a>
+    </div>
+    <div class="sb-item  sb-wx">
+      <div class="box">
+        <div class="ico"><img src="Uploads/Picture/2018/11/14/s5bebd173616a5.png" alt=""></div>
+        <div class="txt middle"><div class="middle-cont">微信<br />
+          公众号</div></div>
+        <div class="pop"><img src="Uploads/Picture/2018/11/17/oQueF61lkFl-M4ANUlHlNkcPwuvw.jpg" alt="" class="img"></div>
+      </div>
+    </div>
+    <div class="sb-item js-gotop topping">
+      <a   href="javascript:;" >
+        <div class="box">
+          <div class="ico"><img src="Uploads/Picture/2018/11/01/s5bdabe1324e28.png" alt=""></div>
+          <div class="txt middle"><div class="middle-cont">回到<br />
+            顶部</div></div>
+        </div>
+      </a>
+    </div></div>        </div>
+<div class="fullpage home_visibi">
+<!--  <style>-->
+<!--    #myalert{ display:none; }-->
+<!--    .recruit .block1{ height: auto}-->
+<!--    /*.layer{background:url(Public/static/themes/image/con_mask.png);;position:fixed;left:0;right: 0;!*top:43px;*!bottom: 0;width:100%;height:100%;z-index: 1000000;}*/-->
+<!--    .layer .myalert{padding:30px;background:#fff;width:240px;position:absolute;margin-top:-100px;top:50%;left:50%;margin-left:-120px;text-align:center; z-index: 100000;display: block;height: 123px;}-->
+<!--    /*.layer .guan{background:url(Public/static/themes/image/clos.png) no-repeat center; display:block;width:15px;height:15px;position:absolute;top:10px;right:10px;}*/-->
+<!--    .layer .text{padding-bottom:15px;font-size:16px;color:#474747;}-->
+<!--    .layer .button{background:none;border:1px solid #bbbbbb;width:91px;height:29px;font:14px/100% "Microsoft YaHei", Arial, Tahoma, Helvetica, sans-serif;color: #707070;}-->
+<!--  </style>-->
+  <div id="myalert" class="layer">
+    <div class="myalert">
+      <a href="javascript:;" onclick="myalert_hide();" class="guan"></a>
+      <div class="text">请输入关键字！</div>
+      <a><button class="button" id="my_ok" style="cursor:pointer ;opacity: 1;transform: translateY(0px);">确定</button></a>
+    </div>
+  </div>
+  <script>
+    function my_alert( title, url) {
+      $('#myalert').show();
+      $('#myalert .myalert div').html(title);
+      if(url){
+        $('#my_ok').click(function(){
+          window.location.href=url;
+        });
+      }else{
+        $('#my_ok').click(function(){
+          $('#myalert').hide();
+        });
+      }
+    }
+    function myalert_hide(){
+      $('#myalert').hide();
+    }
+  </script>
+  <div class="section home1">
+    <div class="x-header  ">
+      <div class="menu-head">
+        <div class="logo" ><a  href="./index.html" target="_blank"  >
+          <img src="Uploads/Picture/2018/11/20/_.._logo_font20240405_uugai.com-d1202-17123090802422-removebg-preview.png" class="img" alt="" title=""/>
+        </a>
+          <a  href="./index.html">
+            <span class="txt"><span class="g_txt"></span> <span class="dot">创旅丝路</span> <span class="g_txt"></span></span>
+          </a></div>    <div class="menu-btn m-show"><span class="line"></span></div>
+      </div>
+      <div class="tools p-show">
+        <div class="search-trigger">
+          <div class="search-box">
+            <div class="search-txt"><input placeholder="search..." class="kkword kf_search" type="text"></div><button class="search-btn submit_base" type="submit">&#xe851;</button>
+          </div>
+        </div>
+
+        <style>
+          .share-item .wechat-qrcode, .share-item .code {padding-top: 10px;}
+
+          @media screen and (max-width: 750px) {
+            .share-item .wechat-qrcode, .share-item .code {padding-top: 0px;display: -ms-flexbox;display: flex;-webkit-box-align: center; align-items: center;-webkit-box-pack: center;
+              -moz-justify-content: center;
+              -webkit-justify-content: center;
+              justify-content: center;}
+            .share-box .icon-wchat.show .wechat-qrcode {visibility: visible;opacity: 1; -webkit-transform: none;transform: none;}
+
+          }
+        </style>
+        <script>
+          $(function() {
+            $(".share-box .icon-wchat").on('click', function() {
+              $(this).toggleClass("show");
+            });
+            $(".menu-btn").on('click', function() {
+              $(".share-box .icon-wchat").removeClass("show");
+            });
+          });
+        </script>
+
+        <div class="calendar-box">
+          <span id="loginStatus"></span>
+          <span id="username"></span>
+          <a id="loginLink" href="../backend/page/login/login.html">登录</a>
+          <button id="logout" style="display: none;">退出</button>
+          <img class="w w_kf" src="Uploads/Picture/2021/04/06/s606c4418c77ba.png" alt="" title="">
+        </div>
+
+        <script>
+          document.addEventListener("DOMContentLoaded", function() {
+            function updateLoginStatus() {
+              const usernameElement = document.getElementById('username');
+              const loginLinkElement = document.getElementById('loginLink');
+              const logoutButton = document.getElementById('logout');
+              const loginStatusElement = document.getElementById('loginStatus');
+
+              // 从 Local Storage 中获取用户信息
+              const userInfo = JSON.parse(localStorage.getItem('userInfo'));
+
+              if (userInfo && userInfo.username) {
+                // 如果存在用户信息，则显示用户名，并显示退出按钮
+                usernameElement.textContent = userInfo.username;
+                loginStatusElement.textContent = '已登录';
+                logoutButton.style.display = 'inline-block';
+                loginLinkElement.style.display = 'none'; // 隐藏登录按钮
+              } else {
+                loginLinkElement.style.display = 'inline-block'; // 显示登录按钮
+                loginStatusElement.textContent = '未登录'; // 显示未登录状态
+              }
+            }
+
+            // 页面加载时更新登录状态
+            updateLoginStatus();
+
+            // 注销功能
+            const logoutButton = document.getElementById('logout');
+            logoutButton.addEventListener('click', function() {
+              // 移除 Local Storage 中的用户信息
+              localStorage.removeItem('userInfo');
+              // 更新登录状态
+              updateLoginStatus();
+              // 跳转到登录页面
+              window.location.href = '/backend/page/login/login.html';
+            });
+          });
+        </script>
+
+
+
+
+      </div>
+      <div class="nav-mod">
+        <div class="search-box m-show">
+          <div class="search-txt"><div class="i"></div><input type="text" placeholder="search..." class="kkword1 kf_search"></div>
+          <button class="search-btn submit_base1" type="submit">搜索</button>
+        </div>
+        <ul class="nav-lv nav-lv1 clear">
+
+          <li   class="nav-item" >
+            <div class="nav-tit">
+              <a class="nav-link"  href="./index.html">首页</a>
+            </div>
+          </li><li   class="nav-item" >
+          <div class="nav-tit">
+            <a class="nav-link"  href="./jigou.html">历史</a>
+          </div>
+        </li><li   class="nav-item" >
+          <div class="nav-tit">
+            <a class="nav-link"  href="./zhengce.html">政策</a>
+            <span class="arr"></span>        </div>
+          <div class="nav-lv nav-lv2">
+            <ul class="nav-grp">
+              <li class="nav-item"><div class="nav-tit"><a class="nav-link" href="./news.html" >新闻动态</a></div></li><li class="nav-item"></li><li class="nav-item"><div class="nav-tit"><a class="nav-link" href="./news_2.html" >通知公告</a></div></li>             </ul>
+          </div>
+        </li><li   class="nav-item" >
+          <div class="nav-tit">
+            <a class="nav-link"  href="../ihchina/TourTemplate-master/show.html">旅游</a>
+            <span class="arr"></span>        </div>
+          <div class="nav-lv nav-lv2">
+            <ul class="nav-grp">
+              <li class="nav-item"><div class="nav-tit"><a class="nav-link" href="../ihchina/TourTemplate-master/show.html" >景点介绍</a></div></li><li class="nav-item"></li><li class="nav-item"><div class="nav-tit"><a class="nav-link" href="./map/index.html" >行程路线</a></div></li>             </ul>
+          </div>
+
+          </li><li   class="nav-item" >
+          <div class="nav-tit">
+            <a class="nav-link"  href="./project.html">文创</a>
+            <span class="arr"></span>        </div>
+          <div class="nav-lv nav-lv2">
+            <ul class="nav-grp">
+              <li class="nav-item"><div class="nav-tit"><a class="nav-link" href="./1.html" >戏曲</a></div></li><li class="nav-item"><div class="nav-tit"><a class="nav-link" href="./2.html" >影视</a></div></li><li class="nav-item"><div class="nav-tit"><a class="nav-link" href="./3.html" >舞蹈</a></div></li><li class="nav-item"><div class="nav-tit"><a class="nav-link" href="./4.html" >传统工艺</a></div></li>            </ul>
+          </div>        </li><li   class="nav-item" >
+
+          <div class="nav-tit">
+            <a class="nav-link"  href="./ziyuan.html">资源</a>
+            <span class="arr"></span>        </div>
+          <div class="nav-lv nav-lv2">
+            <ul class="nav-grp">
+              <li class="nav-item"><div class="nav-tit"><a class="nav-link" href="./shenbaozhinan.html" >下载</a></div></li><li class="nav-item"><div class="nav-tit"><a class="nav-link" href="./video.html" >视频</a></div></li><li class="nav-item"><div class="nav-tit"><a class="nav-link" href="./tuji_list.html" >图集</a></div></li><li class="nav-item"><div class="nav-tit"><a class="nav-link" href=" http://localhost:8080" >H5赏析</a></div></li>             </ul>
+          </div>         </li><li   class="nav-item" >
+          <div class="nav-tit">
+            <a class="nav-link"  href="./luntan.html">论坛</a>
+            <span class="arr"></span>        </div>
+          <div class="nav-lv nav-lv2">
+            <ul class="nav-grp">
+              <li class="nav-item"><div class="nav-tit"><a class="nav-link" href="./luntan.html" >论坛</a></div></li><li class="nav-item"><div class="nav-tit"><a class="nav-link" href="./xuekejianshe.html" >学科建设</a></div></li>             </ul>
+          </div>        </li><li   class="nav-item" >
+          <div class="nav-tit">
+            <a class="nav-link"  href="./guanyuwomeng.html">关于我们</a>
+            <span class="arr"></span>        </div>
+          <div class="nav-lv nav-lv2">
+            <ul class="nav-grp">
+              <li class="nav-item"><div class="nav-tit"><a class="nav-link" href="./zhishichuang.html" >知识窗</a></div></li>             </ul>
+          </div>        </li>    </ul>
+
+        <div class="share-box social-share m-show" data-initialized="true">
+          <a href="#" class="social-share-icon share-item icon-wchat icon-wechat"></a>
+          <a href="#" class="social-share-icon share-item icon-sinawb icon-weibo"></a>
+        </div>
+
+      </div>
+    </div>
+    <script>
+      $(function(){
+        $(".submit_base").click(function () {
+          var kkword = $(".kkword").val().replace(/ /g,"$@*");
+          if(kkword == '' || kkword == "search..."){
+            my_alert("请输入搜索内容");return false;
+          }
+          window.location = "/search_result/keyword/"+kkword;
+        });
+        $(".submit_base1").click(function () {
+          var kkword = $(".kkword1").val().replace(/ /g,"$@*");
+          if(kkword == '' || kkword == "search..."){
+            my_alert("请输入搜索内容");return false;
+          }
+          window.location = "/search_result/keyword/"+kkword;
+        });
+
+        if($(window).width() <=750) {
+          $(".x-header").keyup(function(e){
+            if(e.keyCode === 13){
+              $(".submit_base1").click();
+
+            }
+          });
+        }else{
+          $(".x-header").keyup(function(e){
+            if(e.keyCode === 13){
+              $(".submit_base").click();
+
+            }
+          });
+        }
+        $(".x-container .result1").keyup(function(e){
+          if(e.keyCode === 13){
+            $("#submit").click();
+          }
+        });
+      });
+    </script>
+    <style>
+      .banner_class{height:100% !important;}
+      .banner_class .widget-area-edit{width:1px !important;}
+      .banner_class .widget-area-edit-btn{top:150px !important;}
+    </style>
+    <div class="banner_class" edit_params="width%3D1920%26height%3D960%26wap_width%3D750%26wap_height%3D1334%26zoom%3D3%26opacityShow%3D1%26tabs%3D10%26showLink%3D1"><div class="slick-mod banner">
+
+      <div class="slick-item">
+        <a class="slick-link p-show" style="background-image: url(Uploads/Picture/2022/05/23/s628b5711291f2.jpg);" href="Uploads/Picture/2022/05/23/s628b5711291f2.jpg" target="_blank"   ></a>
+        <a class="slick-link m-show" style="background-image: url(Uploads/Picture/2022/11/30/s6386309562bf3.jpg);" href="" target="_blank"   ></a>        </div>        <div class="slick-item">
+      <div class="p-show">
+
+        <video muted=""  src="Uploads/Media/2022/12/02/2.mp4" type="video/mp4" style="width: 100%;height: 100%;object-fit: cover;"></video>
+        <a href="Uploads/Media/2022/12/02/2.mp4" target="_blank" ></a>
+      </div>
+      <div class="m-show">
+        <!--<video muted="" preload="none"  playsinline="">
+            <source src="Uploads/Media/2022/12/02/m63895db819f45.mp4" type="video/mp4" />
+        </video>-->
+        <!--<video muted="" src="Uploads/Media/2022/12/02/m63895db819f45.mp4" type="video/mp4" style="width: 100%;height: 100%;object-fit: cover;"></video>-->
+        <video  muted webkit-playsinline="" playsinline="" x5-video-player-type="h5" controlsList="nodownload">
+          <source src="Uploads/Media/2022/12/02/" type="video/mp4">
+        </video>
+        <a href="video_detail/26236.html" target="_blank" ></a>
+      </div>
+    </div>        <div class="slick-item">
+      <a class="slick-link p-show" style="background-image: url(Uploads/Picture/3718269b91db01d4ef186c7a2a549c4.jpg);" href="Uploads/Picture/3718269b91db01d4ef186c7a2a549c4.jpg" target="_blank"   ></a>
+      <a class="slick-link m-show" style="background-image: url();" href="../news_details/23399.html" target="_blank"   ></a>        </div>        <div class="slick-item">
+      <a class="slick-link p-show" style="background-image: url(Uploads/Picture/);" href="Uploads/Picture/7e2d3e057a03505f17052e53b94bc39.jpg" target="_blank"   ></a>
+      <div class="p-show">
+
+        <video muted=""  src="Uploads/Media/2022/12/02/丝绸之路视频2.mp4" type="video/mp4" style="width: 100%;height: 100%;object-fit: cover;"></video>
+        <a href="Uploads/Media/2022/12/02/丝绸之路视频2.mp4" target="_blank" ></a>
+      </div>
+      <a class="slick-link m-show" style="background-image: url();" href="/zhengce_details/23021" target="_blank"   ></a>        </div></div>
+      <div class="nav"></div></div></div>
+
+  <div class="section home2">
+    <div class="slot" style="background-image: url(Uploads/Picture/8a129502032c7b16b9826d39f6d495c.jpg)">
+      <!--      添加1-->
+      <div class="block-mod8">
+        <div class="block-item img" id="block-item"><div class="mask" ></div></div>
+        <div edit_params="width%3D960%26height%3D850%26noalert%3D1%26unlimit%3D1%26zoom%3D3"> <style>
+          #block-item{
+            background-image: url("./Public/static/themes/image/temp/");
+          }
+        </style></div>		<div class="block-item">
+        <div class="title">
+          <div class="h30">
+            <div style="margin: 3px"><a href="jigou.html">历史</a></div>				</div>
+          <div class="dot"></div></div>
+        <div class="list">
+          <div class="list-item l1"><a href="jigou.html#target1"><a href="jigou.html">丝路岁月</a></a></div><div class="list-item l2"><a href="jigou.html#target1"><a href="jigou.html">繁华织影</a></a></div><div class="list-item l3"><a href="jigou.html#target1">衔接时空</a></div><div class="list-item l4"><a href="jigou.html#target1">天下之交</a></div><div class="list-item l5"><a href="jigou.html#target1">历史回廊</a></div><div class="list-item l6"><a href="jigou.html#target1">往昔盈袖</a></div>			</div>
+      </div>
+  </div>
+    </div>
+
+<!--    <div class="title middle"><div class="title-txt middle-cont"><div></div></div></div>-->
+    <div class="book" >
+
+    </div>
+  </div>
+
+  <div class="section home3">
+    <style>
+      .home3 .widget-area-edit-btn{
+        top:100px!important;
+      }
+    </style>
+    <div class="bg" edit_params="width%3D1920%26height%3D960%26unlimit%3D1"><div class="bg" style="background-image: url(Public/static/themes/image/temp/tu/Vmake-1712221027.jpg);"><div class="mask"></div></div></div>	<div class="slot-box">
+    <div class="slot">
+<!--      添加2-->
+
+
+    </div>
+  </div>
+    <div class="cont" style="right: 760px ;top: 245px">
+      <div class="h30">
+        <div>中巴经济走廊（CPEC，China-Pakistan Economic Corridor）</div>		</div>
+
+      <div class="h24"><p>
+        <span style="font-size:24px;">总投资额<span style="font-size:32px;">60亿</span>美元</span>
+      </p></div>		<div class='t_more w16'>
+      <div><a href="./zhengce.html"><strong>查看更多</strong></a></div>		</div>
+    </div>
+  </div>
+
+  <div class="section home4">
+    <div class="row">
+      <div class="col">
+        <div class="box">
+          <div class="title">
+            <div class='h30'>
+              <div>新闻动态</div>					</div>
+            <div class='t_more'>
+              <div><a href="./news.html">更多</a></div>					</div>
+          </div>
+          <div edit_params="category_id%3D9%26tabs%3D1%26width%3D440%26height%3D248%26pagesize%3D1"><div class="img" style="background-image: url(Uploads/Picture/2022/11/30/s638762cf9992e.jpg);">
+            <a  title="" class="link" href="./news.html" target="_blank"  >
+              <div class="h16" title="">"一带一路"可称为中国第二次改革开放</div>
+            </a>
+          </div></div>				<div class="ul1" edit_params="category_id%3D9%26pagesize%3D5">    <div class="li"><div class="date">2024.03.24</div><div class="h16"><a title="读书 | 徒步，以最笨拙的方式致敬丝绸之路" href="./news.html" target="_blank" >读书 | 徒步，以最笨拙的方式致敬丝绸之路</a></div></div>    <div class="li"><div class="date">2024.03.21</div><div class="h16"><a title="丝绸之路：中华民族开辟的友好交往之路" href="./news.html" target="_blank" >丝绸之路：中华民族开辟的友好交往之路</a></div></div>    <div class="li"><div class="date">2024.03.21</div><div class="h16"><a title="弘扬丝路精神，共创共享美好未来" href="./news.html" target="_blank" >弘扬丝路精神，共创共享美好未来</a></div></div>    <div class="li"><div class="date">2024.03.21</div><div class="h16"><a title="焦点访谈：丝路同行 双向奔赴的繁荣之路" href="./news.html" target="_blank" >焦点访谈：丝路同行 双向奔赴的繁荣之路</a></div></div>    <div class="li"><div class="date">2024.03.20</div><div class="h16"><a title="丝绸之路上，1400多年前的“世博会”" href="./news.html" target="_blank" >丝绸之路上，1400多年前的“世博会”</a></div></div></div>			</div>
+      </div>
+
+      <div class="col">
+        <div class="box">
+          <div class="title">
+            <div class='h30'>
+              					</div>
+            <div class='t_more'>
+              				</div>
+          </div>
+          <div class="ul2" edit_params="category_id%3D25%26pagesize%3D3">    <div class="li">
+            <div class="h16"><a title="【一带一路·观察】“一带一路”沿线国家的民生支出概况" href="./news.html" target="_blank"   >【一带一路·观察】“一带一路”沿线国家的民生支出概况</a></div>
+            <div class="p">
+              民生（Livelihood）自古以来就是思想家和政治家关注与诠释的重要治理理念，一般指民众的基本生计与福祉...        </div>
+            <div class="date" title="1709776560">2024.03.07</div>
+          </div>    <div class="li">
+            <div class="h16"><a title="数据梳理共建“一带一路”10年来亮眼成绩单”" href="./news.html" target="_blank"   >数据梳理共建“一带一路”10年来亮眼成绩单...</a></div>
+            <div class="p">
+              央视网消息：国务院新闻办公室10月10日发布《共建“一带一路”：构建人类命运共同体的重大实践》白皮书，全面介绍了共建“一带一路”10年来取得的丰硕成果。        </div>
+            <div class="date" title="1709776380">2024.03.07</div>
+          </div>    <div class="li">
+            <div class="h16"><a title="“一带一路”国际技能大赛，今年6月重庆见" href="./news.html" target="_blank"   >“一带一路”国际技能大赛，今年6月重庆见</a></div>
+            <div class="p">
+
+
+
+
+              第二届“一带一路”国际技能大赛执委会第一次全体会议在重庆举行...        </div>
+            <div class="date" title="1709255820">2024.03.01</div>
+          </div></div>			</div>
+      </div>
+
+      <div class="col">
+        <div class="box">
+          <div class="title">
+            <div class='h30'>
+              <div>专题报道</div>					</div>
+            <div class='t_more'>
+              <div><a href="./news_2.html">更多</a></div>					</div>
+          </div>
+          <div class="ul3" edit_params="category_id%3D12%26pagesize%3D3">    <div class="li">
+            <div class="h16"><a title="" href="./news_2.html" target="_blank" >团结合作 共赴“一带一路”发展新征程——习近平主席在第三届“一带一路”国际合作高峰论坛开幕式上主旨演讲的世界回响</a></div>
+            <div class="date">2024.03.21</div>
+          </div>    <div class="li">
+            <div class="h16"><a title="" href="./news_2.html" target="_blank" >中非共建“一带一路”图片展在肯尼亚开幕</a></div>
+            <div class="date">2024.03.21</div>
+          </div>    <div class="li">
+            <div class="h16"><a title="" href="./news_2.html" target="_blank" >中非共建“一带一路”务实合作图片展在肯尼亚开幕</a></div>
+            <div class="date">2024.03.21</div>
+          </div></div>				<div edit_params="category_id%3D12%26tabs%3D1%26width%3D440%26height%3D248%26pagesize%3D1"><div class="img" style="background-image: url(Uploads/Picture/2021/04/19/s607d0ab6d1f71.png);">
+          <a  title="" class="link" href="./news_2.html" target="_blank"  >
+            <div class="h16" title="">多国人士高度评价习近平主席在第三次“一带一路”建设座谈会上的重要讲话</div>
+          </a>
+        </div></div>			</div>
+      </div>
+    </div>
+  </div>
+
+
+  <div class="section home5">
+    <style>
+      .home5 .widget-area-edit-btn{
+        top:100px!important;
+      }
+    </style>
+    <div edit_params="width%3D1920%26height%3D960%26unlimit%3D1%26bg_img_name%3Dhome5"><style>
+      .home5{
+        background-image: url("Uploads/Picture/png77.jpg");
+      }
+    </style>
+
+    </div>		<div class="h30"><span class="s" style="color: black">
+			<div style="color: black">丝绸之路地图</div>		</span></div>
+    <div class="mapW">
+      <div class="map">
+        <div class="area">
+
+        </div>
+      </div>
+
+      <div class="map-cont">
+        <div class="map-item tab-mod">
+          <div class="h24 pro_name">古今对比</div>
+
+          <div class="tab-bar">
+            <div class="tab-track">
+              <div class="tab-term" data-key="p">古代</div>
+              <div class="tab-term" data-key="r">现代</div>
+
+            </div>
+          </div>
+
+          <div class="tab-cont map_num">
+            <!-- 国家级项目 -->
+            <div class="tab-item">
+              <div class="table" style="max-width:none;width: auto;">
+                <div class='td'><a class="link" href="./project.html?tid=1#sy_target1" style="display:block;"><div class="num">251</div><div class="p">民间文学</div></a></div><div class='td'><a class="link" href="/project.html?tid=2#sy_target1" style="display:block;"><div class="num">431</div><div class="p">传统音乐</div></a></div><div class='td'><a class="link" href="/project.html?tid=3#sy_target1" style="display:block;"><div class="num">356</div><div class="p">传统舞蹈</div></a></div><div class='td'><a class="link" href="/project.html?tid=4#sy_target1" style="display:block;"><div class="num">473</div><div class="p">传统戏剧</div></a></div><div class='td'><a class="link" href="/project.html?tid=5#sy_target1" style="display:block;"><div class="num">213</div><div class="p">曲艺</div></a></div><div class='td'><a class="link" href="/project.html?tid=6#sy_target1" style="display:block;"><div class="num">166</div><div class="p">传统体育、游艺与杂技</div></a></div><div class='td'><a class="link" href="/project.html?tid=7#sy_target1" style="display:block;"><div class="num">417</div><div class="p">传统美术</div></a></div><div class='td'><a class="link" href="/project.html?tid=8#sy_target1" style="display:block;"><div class="num">629</div><div class="p">传统技艺</div></a></div><div class='td'><a class="link" href="/project.html?tid=9#sy_target1" style="display:block;"><div class="num">182</div><div class="p">传统医药</div></a></div><div class='td'><a class="link" href="/project.html?tid=10#sy_target1" style="display:block;"><div class="num">492</div><div class="p">民俗</div></a></div>							</div>
+
+              <!--									<div class="p_mor"></div>-->
+              <div class="p_mor"></div>
+              <div class="total">总计：<span class="b">3610</span>项</div>
+            </div>
+            <!-- 国家级传承人 -->
+            <div class="tab-item">
+              <div class="table" style="max-width:none;width: auto;">
+                <div class='td '><a class="link" href="../representative.html?tid=1#target1"  style="display:block;"><div class="num">123</div><div class="p">民间文学</div></a></div><div class='td '><a class="link" href="/representative.html?tid=2#target1"  style="display:block;"><div class="num">380</div><div class="p">传统音乐</div></a></div><div class='td '><a class="link" href="/representative.html?tid=3#target1"  style="display:block;"><div class="num">298</div><div class="p">传统舞蹈</div></a></div><div class='td '><a class="link" href="/representative.html?tid=4#target1"  style="display:block;"><div class="num">782</div><div class="p">传统戏剧</div></a></div><div class='td '><a class="link" href="/representative.html?tid=5#target1"  style="display:block;"><div class="num">207</div><div class="p">曲艺</div></a></div><div class='td '><a class="link" href="/representative.html?tid=6#target1"  style="display:block;"><div class="num">87</div><div class="p">传统体育、游艺与杂技</div></a></div><div class='td '><a class="link" href="/representative.html?tid=7#target1"  style="display:block;"><div class="num">377</div><div class="p">传统美术</div></a></div><div class='td '><a class="link" href="/representative.html?tid=8#target1"  style="display:block;"><div class="num">513</div><div class="p">传统技艺</div></a></div><div class='td '><a class="link" href="/representative.html?tid=9#target1"  style="display:block;"><div class="num">130</div><div class="p">传统医药</div></a></div><div class='td '><a class="link" href="/representative.html?tid=10#target1"  style="display:block;"><div class="num">160</div><div class="p">民俗</div></a></div>							</div>
+              <!--									<div class="p_mor"></div>-->
+              <div class="p_mor"></div>
+              <div class="total">总计：<span class="b">3057</span>项</div>
+            </div>
+            <!-- 省级项目 -->
+            <div class="tab-item">
+              <div class="table" style="max-width:none;width: auto;">
+                <div class='td'><div class="num">0</div><div class="p">民间文学</div></div><div class='td'><div class="num">0</div><div class="p">传统音乐</div></div><div class='td'><div class="num">0</div><div class="p">传统舞蹈</div></div><div class='td'><div class="num">0</div><div class="p">传统戏剧</div></div><div class='td'><div class="num">0</div><div class="p">曲艺</div></div><div class='td'><div class="num">0</div><div class="p">传统体育、游艺与杂技</div></div><div class='td'><div class="num">0</div><div class="p">传统美术</div></div><div class='td'><div class="num">0</div><div class="p">传统技艺</div></div><div class='td'><div class="num">0</div><div class="p">传统医药</div></div><div class='td'><div class="num">0</div><div class="p">民俗</div></div>							</div>
+              <!--									<div class="p_mor"></div>-->
+              <div class="p_mor"></div>
+              <div class="total">总计：<span class="b">0</span>项</div>
+            </div>
+            <!-- 省级传承人 -->
+            <div class="tab-item">
+              <div class="table" style="max-width:none;width: auto;">
+                <div class='td'><div class="num">0</div><div class="p">民间文学</div></div><div class='td'><div class="num">0</div><div class="p">传统音乐</div></div><div class='td'><div class="num">0</div><div class="p">传统舞蹈</div></div><div class='td'><div class="num">0</div><div class="p">传统戏剧</div></div><div class='td'><div class="num">0</div><div class="p">曲艺</div></div><div class='td'><div class="num">0</div><div class="p">传统体育、游艺与杂技</div></div><div class='td'><div class="num">0</div><div class="p">传统美术</div></div><div class='td'><div class="num">0</div><div class="p">传统技艺</div></div><div class='td'><div class="num">0</div><div class="p">传统医药</div></div><div class='td'><div class="num">0</div><div class="p">民俗</div></div>							</div>
+              <!--									<div class="p_mor"></div>-->
+              <div class="p_mor"></div>
+              <div class="total">总计：<span class="b">0</span>人</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <script>
+        $(function() {
+          $('.home5 .tab-term').on('click',function() {
+            var index = $(this).index();
+            $(document).find('.home5 .tab-cont .tab-item').eq(index).addClass('act').siblings().removeClass('act');
+          });
+
+          $(".pop_s").click(function(){
+            //$(".pop_s").click(function(){
+            var key = $(this).attr('key');
+            var pro_name = $(this).html();
+            $('.map-cont .map-item .pro_name').html('【 '+pro_name+' 】');
+            var act = $('.home5 .map-cont .cur').attr('data-key');
+            console.log(act);
+            if(key){
+              var  data = {
+                province :key,
+                act :act,
+
+              };
+
+              $.post("/Site/Index/get_map_html.html",data,function (res) {
+
+                if(res){
+                  // $('.map_num').html('<div class="tab-item act"><div class="table"><div class="td"><div class="num">07</div><div class="p">民间文学</div></div><div class="td"><div class="num">03</div><div class="p">传统音乐</div></div><div class="td"><div class="num">08</div><div class="p">传统舞蹈</div></div><div class="td"><div class="num">10</div><div class="p">传统戏剧</div></div><div class="td"><div class="num">08</div><div class="p">传统美术</div></div><div class="td"><div class="num">06</div><div class="p">传统技艺</div></div><div class="td h"><div class="num">06</div><div class="p">传统体育、游艺与杂技</div></div><div class="td h s"><div class="num">35</div><div class="p">传统医药</div></div><div class="td l"><div class="num">06</div><div class="p">民俗</div></div><div class="td l"><div class="num">14</div><div class="p">曲艺</div></div></div><div class="total">总计：<span class="b">103</span>项</div></div>');
+                  $('.map_num').html(res.html);
+
+                }else{
+
+                }
+              });
+            }
+          });
+        });
+
+
+      </script>
+    </div>
+  </div>
+  <div class="section home6 tab-mod">
+    <style>
+      .home6 .widget-area-edit{
+        left: 100px;
+        top:100px!important;
+      }
+    </style>
+    <div class="tab-cont" edit_params="width%3D960%26height%3D960%26unlimit%3D1%26zoom%3D4%26tabs%3D6"><div class="tab-item" style="background-image: url(Uploads/Picture/2019/03/04/_r1_c108f-54728892ce82.jpg);"></div><div class="tab-item" style="background-image: url(Uploads/Picture/2019/03/04/_r0_c09d9-5eef28c092dd.jpg);"></div><div class="tab-item" style="background-image: url(Uploads/Picture/2019/03/04/_r1_c073e-178dab4abde5.jpg);"></div><div class="tab-item" style="background-image: url(Uploads/Picture/2019/03/04/_r0_c155bbc4.jpg);"></div><div class="tab-item" style="background-image: url(Uploads/Picture/2019/03/04/_r0_c0b83-6e74733c4c90.jpg);"></div><div class="tab-item" style="background-image: url(Uploads/Picture/2019/03/04/_r1_c0ac7-0e2f304a0a9c.jpg);"></div></div>
+    <div edit_params="category_id%3D44%26pagesize%3D6">
+      <div class="tab-bar">
+        <div class="title middle">
+          <div class="title-txt middle-cont">
+            <div>人物</div>		</div>
+        </div>
+
+        <div class="tab-track justify">
+          <div class="tab-term t1" ><div class="h16"><a href="" target="_blank" title="朱新予：蚕丝专家、丝绸教育家">朱新予：蚕丝专家、丝绸教育家</a></div></div>&nbsp;<div class="tab-term t2" ><div class="h16"><a href="" target="_blank" title="梅兰芳：著名京剧大师，旦角梅派创始人">梅兰芳：著名京剧大师，旦角梅派创始人</a></div></div>&nbsp;<div class="tab-term t3" ><div class="h16"><a href="" target="_blank" title="张骞：汉代杰出的外交家、旅行家、探险家，丝绸之路的开拓者">张骞：丝绸之路的开拓者</a></div></div>&nbsp;<div class="tab-term t4" ><div class="h16"><a href="" target="_blank" title="郑和：郑和七次作为正使太监下西洋">郑和：郑和七次作为正使太监下西洋</a></div></div>&nbsp;<div class="tab-term t5" ><div class="h16"><a href="" target="_blank" title=“玄奘：西行求法，以解迷惑”>玄奘：西行求法，以解迷惑</a></div></div>&nbsp;<div class="tab-term t6" ><div class="h16"><a href="" target="_blank" title="李时珍：明代著名医药学家">李时珍：明代著名医药学家</a></div></div>&nbsp;	</div>
+
+        <div class="p-more middle">
+          <a href="./luntan.html" class="link middle-cont">查看更多</a>
+        </div>
+      </div></div></div>
+
+  <div class="section home7" id="home7">
+    <style>
+      .list .widget-area-edit-btn{
+        top: 150px!important;
+      }
+      .right .widget-area-edit-btn{
+        top: 150px!important;
+      }
+      .home7 .widget-area-edit-btn{
+        bottom: auto !important;
+        top: 230px!important;
+      }
+      /*.home7 .img .widget-area-edit-btn{
+          left: 150px!important;
+          top: 100px!important;
+
+      }*/
+      .home7 .i1 .widget-area-edit-btn{
+        left: 120px!important;
+        top: 80px!important;
+
+      }
+
+      .home7 .i2 .widget-area-edit-btn{
+        left: 280px!important;
+        top: 180px!important;
+
+      }
+    </style>
+    <div edit_params="width%3D1920%26height%3D960%26zoom%3D3%26unlimit%3D1%26noalert%3D1"><style>
+      #home7{
+        background-image: url("Public/static/themes/image/temp/tu/rBABCl_lq5eAIVoBAAAAAAAAAAA599.3200x1800.jpg");
+      }
+    </style></div>		<div class="img i2" edit_params="width%3D1222%26height%3D540%26zoom%3D3%26showAlt%3D1"><img src="Uploads/Picture/s58535685318b3.png" alt="" title=""/></div>	<div class="cont c1">
+    <div class="h30">构建“一带一路”立体互联互通网络</div>
+    <div class="p">
+      <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 中方将加快推进中欧班列高质量发展，参与跨里海国际运输走廊建设，办好中欧班列国际合作论坛，会同各方搭建以铁路、公路直达运输为支撑的亚欧大陆物流新通道。
+        积极推进“丝路海运”港航贸一体化发展，加快陆海新通道、空中丝绸之路建设。</div>			</div>
+    <div class='t_more w16'>
+      <div><a href="./zhengce.html">查看更多</a></div>		</div>
+  </div>
+<!--    <div class="cont c2" style="top: 350px;left: 1000px">-->
+<!--      <div class="h30">“一带一路”国际合作重大项目</div>		<div class="p">-->
+<!--      <div >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 全国27座城市已开通中欧班列线路51条，到达欧洲11个国家的28座城市。自2011年3月开行以来，截止2017年4月已累计开行3000多列，成国际物流陆路运输的骨干通道。-->
+<!--        印尼雅万高铁，-->
+<!--        雅加达-万隆高铁是首个采用中国技术、中国标准、中国装备的综合系统性境外高铁项目，建成后，将成为印尼乃至东南亚第一条高铁。-->
+<!--        俄罗斯莫斯科-喀山高铁，-->
+<!--        莫斯科-喀山高铁建成后，莫斯科至喀山的列车运行时间将从现在的14个小时缩短到3.5个小时。</div>		</div>-->
+<!--      <div class='t_more w16'>-->
+<!--        <div><a href="./zixun.html">查看更多</a></div>		</div>-->
+<!--    </div>-->
+  </div>
+
+  <div class="section home8">
+    <style>
+      .list .widget-area-edit-btn{
+        top: 150px!important;
+      }
+      .right .widget-area-edit-btn{
+        top: 150px!important;
+      }
+    </style>
+    <div class="right">
+
+      <div class="list-item l0">
+        <div edit_params="width%3D320%26height%3D960%26zoom%3D3%26title1Show%3D1%26title1Max%3D10%26title2Show%3D1%26title2Max%3D6%26showLink%3D1"><div class="cont"><div class="title-txt">展览</div>
+          <div class="dot"></div><a href="./project.html"   class="link">查看更多</a></div>
+
+          <style>
+            .l0{
+              background-image: url("Uploads/Picture/2018/11/14/s5bebc4c89e3a4.jpg")!important;
+            }
+          </style></div>		</div>
+    </div>
+    <div class="list">
+
+      <div class="list-item l1">
+        <div edit_params="width%3D640%26height%3D960%26zoom%3D3%26title1Show%3D1%26title1Max%3D22%26showLink%3D1"><div class="h30"><a  href="./1.html" target="_blank"  >戏曲</a></div>
+          <style>
+            .l1{
+              background-image: url("Uploads/Picture/1.jpg")!important;
+            }
+          </style></div>		</div>
+      <div class="list-item l2">
+        <div edit_params="width%3D640%26height%3D960%26zoom%3D3%26title1Show%3D1%26title1Max%3D22%26showLink%3D1"><div class="h30"><a  href="./2.html" target="_blank"  >影视</a></div>
+          <style>
+            .l2{
+              background-image: url("Uploads/Picture/2.jpg")!important;
+            }
+          </style></div>		</div>
+      <div class="list-item l3">
+        <div edit_params="width%3D640%26height%3D960%26zoom%3D3%26title1Show%3D1%26title1Max%3D22%26showLink%3D1"><div class="h30"><a  href="./3.html" target="_blank"  >舞蹈</a></div>
+          <style>
+            .l3{
+              background-image: url("Uploads/Picture/3.jpg")!important;
+            }
+          </style></div>		</div>
+      <div class="list-item l4">
+        <div class="home8_img_1" edit_params="width%3D640%26height%3D960%26zoom%3D3%26title1Show%3D1%26title1Max%3D22%26title2Show%3D1%26title2Max%3D6%26showLink%3D1"><div class="h30"><div class="title-txt">传统工艺</div><div class="dot"></div>
+         </div><div class="title"></div>
+
+          <style>
+            .l4{
+              background-image: url("Uploads/Picture/4.jpg")!important;
+            }
+          </style></div>		</div>
+      <div class="list-item l5">
+        <div class="home8_img_2" edit_params="width%3D640%26height%3D960%26zoom%3D3%26title1Show%3D1%26title1Max%3D22%26title2Show%3D1%26title2Max%3D6%26showLink%3D1"><div class="h30"><div class="title-txt">古迹</div><div class="dot"></div>
+         </div><div class="title"></div>
+
+          <style>
+            .l5{
+              background-image: url("Uploads/Picture/5.jpg")!important;
+            }
+          </style></div>		</div>
+    </div>
+  </div>
+
+  <div class="section fp-auto-height">
+    <div class="x-footer">
+      <!--      <div class="other-site">-->
+      <!--        <div class="x-wrap">-->
+      <!--          <div class="left">-->
+      <!--            <div class="h22"><div>友情链接</div></div>-->
+      <!--            <div edit_params="title1Show%3D1%26title1Max%3D28%26showLink%3D1"><div class="ul">-->
+      <!--              <div class="li"><a  href="www.mct.gov.cn/" target='_blank'  >中华人民共和国文化和旅游部</a></div><div class="li"><a  href="www.ncha.gov.cn/" target='_blank'  >国家文物局</a></div><div class="li"><a  href="en.unesco.org/" target='_blank'  >联合国教育、科学与文化组织</a></div><div class="li"><a  href="www.crihap.cn/" target='_blank'  >联合国教科文组织亚太地区非物质文化遗产国际培训中心</a></div><div class="li"><a  href="www.irci.jp/" target='_blank'  >联合国教科文组织亚太地区非物质文化遗产国际研究中心</a></div><div class="li"><a  href="www2.ichcap.org/" target='_blank'  >联合国教科文组织亚太地区非物质文化遗产国际信息和网络中心</a></div><div class="li"><a  href="www.zgysyjy.org.cn/" target='_blank'  >中国影视研究院</a></div><div class="li"><a  href="www.gmfyg.org.cn/" target='_blank'  >中国工艺美术馆、中国非物质文化遗产馆</a></div><div class="li"><a  href="www.chinafolklore.org/" target='_blank'  >中国民俗学网</a></div></div></div>                </div>-->
+
+      <!--          <div class="right">-->
+      <!--            <div class="h22"><div>地方非物质文化遗产网</div></div>-->
+      <!--            <div edit_params="title1Show%3D1%26title1Max%3D4%26showLink%3D1"><div class="ul">-->
+      <!--              <div class="li"><a  href="whlyj.beijing.gov.cn/" target='_blank'  >北京</a></div><div class="li"><a  href="www.ichtianjin.com/" target='_blank'  >天津</a></div><div class="li"><a  href="hebculture.cn" target='_blank'  >河北</a></div><div class="li"><a  href="wlt.shanxi.gov.cn/" target='_blank'  >山西</a></div><div class="li"><a  href="www.nmgfeiyi.cn/" target='_blank'  >内蒙古</a></div><div class="li"><a  href="whly.ln.gov.cn/" target='_blank'  >辽宁</a></div><div class="li"><a  href="whhlyt.jl.gov.cn/" target='_blank'  >吉林</a></div><div class="li"><a  href="wlt.hlj.gov.cn/" target='_blank'  >黑龙江</a></div><div class="li"><a  href="www.ichshanghai.cn/" target='_blank'  >上海</a></div><div class="li"><a  href="www.jsfybh.com/#/homePage" target='_blank'  >江苏</a></div><div class="li"><a  href="www.zjich.cn/" target='_blank'  >浙江</a></div><div class="li"><a  href="www.anhuify.net" target='_blank'  >安徽</a></div><div class="li"><a  href="www.fjysg.net/" target='_blank'  >福建</a></div><div class="li"><a  href="dct.jiangxi.gov.cn/" target='_blank'  >江西</a></div><div class="li"><a  href="www.sdfeiyi.org/" target='_blank'  >山东</a></div><div class="li"><a  href="hct.henan.gov.cn/" target='_blank'  >河南</a></div><div class="li"><a  href="wlt.hubei.gov.cn/hbsfwzwhycw/" target='_blank'  >湖北</a></div><div class="li"><a  href="whhlyt.hunan.gov.cn/" target='_blank'  >湖南</a></div><div class="li"><a  href="www.gdsqyg.com/agdfyzg/index" target='_blank'  >广东</a></div><div class="li"><a  href="www.gxfybhw.cn/" target='_blank'  >广西</a></div><div class="li"><a  href="lwt.hainan.gov.cn/" target='_blank'  >海南</a></div><div class="li"><a  href="www.cqwhysyj.cn/" target='_blank'  >重庆</a></div><div class="li"><a  href="www.ichsichuan.cn/" target='_blank'  >四川</a></div><div class="li"><a  href="www.gzfwz.org.cn/" target='_blank'  >贵州</a></div><div class="li"><a  href="www.ynich.cn/" target='_blank'  >云南</a></div><div class="li"><a  href="www.chinatibetnews.com/fy/" target='_blank'  >西藏</a></div><div class="li"><a  href="whhlyt.shaanxi.gov.cn/" target='_blank'  >陕西</a></div><div class="li"><a  href="wlt.gansu.gov.cn/" target='_blank'  >甘肃</a></div><div class="li"><a  href="whlyt.qinghai.gov.cn/" target='_blank'  >青海</a></div><div class="li"><a  href="whhlyt.nx.gov.cn/" target='_blank'  >宁夏</a></div><div class="li"><a  href="wlt.xinjiang.gov.cn/" target='_blank'  >新疆</a></div></div></div>                </div>-->
+      <!--        </div>-->
+      <!--      </div>-->
+      <div class="about-site ">
+        <div class="x-wrap">
+          <div edit_params="title1Show%3D1%26title1Max%3D20%26showLink%3D1%26tabs%3D5"><div class="link">
+
+  </div>
+  <script>
+    "use strict";
+    var home1Flag = false;
+    $(function(){
+      if(!device().isMobile){
+        $('.fullpage').fullpage({
+          anchors: ['page1', 'page2', 'page3', 'page4', 'page5', 'page6', 'page7', 'page8', 'page9'],
+          verticalCentered: false,
+          afterRender: function(x){
+            $('.home_visibi').css('visibility', 'visible');
+            $('.home_visibi').css('opacity', 1);
+          },
+          afterLoad: function(anchorLink, index){
+
+            if(index > 1){
+              $('.sidebar').fadeIn();
+              $(".hotspot").addClass("x-show");
+            }else{
+              $('.sidebar').fadeOut();
+              $(".hotspot").removeClass("x-show");
+              /*if(home1Flag){
+                  if($(".home1").hasClass("active")){
+                      if ($(window).width() < 768) {
+                          if($(".home1 .slick-active .m-show").find("video").size()>0){
+                              $(".home1 .slick-active .m-show").find("video")[0].play();
+                          }else{
+                              $(".home1 .slick-mod").slick("slickPlay");
+                          }
+                      } else {
+                          if($(".home1 .slick-active .p-show").find("video").size()>0){
+                              $(".home1 .slick-active .p-show").find("video")[0].play();
+                          }else{
+                              $(".home1 .slick-mod").slick("slickPlay");
+                          }
+                      }
+                  }
+              }*/
+            }
+
+            (function(){
+              var tm = new TimelineMax();
+              var book = $('.home2 .book-item');
+
+              var onoff = true;
+
+              if(index == 2){
+                if(onoff){
+                  onoff = false;
+
+                  tm.staggerFromTo(book, 1, {
+                    autoAlpha: 0,
+                    cycle: {
+                      y: ['50%', '-50%']
+                    },
+                    delay: 0.2
+                  }, {
+                    autoAlpha: 1,
+                    cycle: {
+                      y: ['0%', '0%']
+                    },
+                    delay: 0.2
+                  }, 0.2);
+                }else{
+                  tm.restart();
+                }
+              }else{
+                TweenMax.killChildTweensOf($('.home2'));
+                book.removeAttr('style');
+              }
+            })();
+
+            (function(){
+              var tm1 = new TimelineMax();
+              var tm2 = new TimelineMax();
+              var slot = $('.home3 .slot-item');
+              var slot1 = slot.slice(0, slot.length / 2);
+              var slot2 = slot.slice(slot.length / 2);
+
+              var onoff = true;
+
+              if(index == 3){
+                if(onoff){
+                  onoff = false;
+                  tm1.staggerFrom(slot1, 2, {
+                    bottom: '100%',
+                    cycle: {
+                      ease:function(i) {
+                        return Back.easeOut.config(Math.random() * 3);
+                      }
+                    }
+                  });
+                  tm2.staggerFrom(slot2, 2, { top: '100%',
+                    cycle: {
+                      ease:function(i) {
+                        return Back.easeOut.config(Math.random() * 3);
+                      }
+                    }
+                  });
+                }else{
+                  tm1.restart();
+                  tm2.restart();
+                }
+              }else{
+                TweenMax.killChildTweensOf($('.home3'));
+                slot.removeAttr('style');
+              }
+            })();
+
+            (function(){
+              var tm = new TimelineMax();
+              var term = $('.home6 .tab-term');
+              var onoff = true;
+
+              if(index == 6){
+                if(onoff){
+                  onoff = false;
+                  tm.staggerFromTo(term, 2, {
+                    autoAlpha: 0,
+                    cycle: {
+                      y: ['50%', '-50%'],
+                      ease:function(i) {
+                        return Back.easeOut.config(Math.random() * 3);
+                      }
+                    },
+                    delay: 0.3
+                  }, {
+                    autoAlpha: 1,
+                    cycle: {
+                      y: ['0%', '0%'],
+                      ease:function(i) {
+                        return Back.easeOut.config(Math.random() * 3);
+                      }
+                    },
+                    delay: 0.3
+                  });
+                }else{
+                  tm.restart();
+                }
+              }else{
+                TweenMax.killChildTweensOf($('.home6'));
+                term.removeAttr('style');
+              }
+            })();
+
+            (function(){
+              var tm = new TimelineMax();
+              var img = $('.home7 .img');
+
+              var onoff = true;
+
+              if(index == 7){
+                if(onoff){
+                  onoff = false;
+                  tm.staggerFromTo(img, 1, {
+                    autoAlpha: 0,
+                    cycle: {
+                      y: ['-100%', '100%']
+                    },
+                    delay: 0.1
+                  }, {
+                    autoAlpha: 1,
+                    cycle: {
+                      y: ['0%', '0%']
+                    },
+                    delay: 0.1
+                  }, 0.2);
+                }else{
+                  tm.restart();
+                }
+              }else{
+                TweenMax.killChildTweensOf($('.home7'));
+                img.removeAttr('style');
+              }
+            })();
+          },
+          onLeave:function(index, nextIndex,direction){
+            if(nextIndex == $(".fullpage .section").length){
+              $(".hotspot").css({
+                'bottom':$(".x-footer").height()
+              })
+            }else{
+              $(".hotspot").css({
+                'bottom':0
+              })
+            }
+          }
+        });
+
+        $('.sb-item:last').on('click', function(){
+          $.fn.fullpage.moveTo(1, 0);
+        });
+      }else{
+        $('.home1').css('height', $(window).height() + 'px');
+      }
+
+      /*$('.home1 .slick-mod').slick({
+          autoplay: true,
+          arrows: false,
+          dots: true
+      });*/
+
+      $('.home6 .tab-term').on('mouseenter', function(){
+        $(this).triggerHandler('click');
+      });
+
+      //TODO:首页第六屏人物  为解决图片加载不出来加的，解决后删除即可
+      $('.home6 .tab-term').hover(function() {
+        var index = $(this).index();
+        $('.home6 .tab-item').eq(index).addClass('act').siblings().removeClass('act');
+      });
+
+      $('.home8 .list .list-item').on('mouseenter', function(){
+        var $this = $(this);
+        var $sib = $this.siblings().slice(1);
+
+        if(!$this.hasClass('cur')){
+          $this.addClass('cur');
+          $sib.addClass('sib');
+        }
+      });
+
+      $('.home8 .list .list-item').on('mouseleave', function(){
+        var $this = $(this);
+        var $sib = $this.siblings().slice(1);
+
+        if($this.hasClass('cur')){
+          $this.removeClass('cur');
+          $sib.removeClass('sib');
+        }
+      });
+
+      $('.home8 .right-item').on('mouseenter', function(){
+        var $this = $(this);
+        var $sib = $this.siblings();
+
+        if(!$this.hasClass('cur')){
+          $this.addClass('cur');
+          $sib.addClass('sib');
+        }
+      });
+
+      $('.home8 .right-item').on('mouseleave', function(){
+        var $this = $(this);
+        var $sib = $this.siblings();
+
+        if($this.hasClass('cur')){
+          $this.removeClass('cur');
+          $sib.removeClass('sib');
+        }
+      });
+
+      if($(window).width() <= 750){
+        $('.sidebar').show();
+
+        $(window).scroll(function(){
+          if($(".home2").offset().top - $(window).scrollTop() < 0){
+            $(".hotspot").addClass("x-show");
+          }else{
+            $(".hotspot").removeClass("x-show");
+          }
+        })
+      }
+    });
+
+  </script>
+  <script>
+    $(function() {
+      if ($(window).width() < 768) {
+        $(".home1 .slick-mod").on("init", function(event, slick) {
+          //home1Flag = true;
+          if ($(".home1 .slick-mod .slick-current .m-show").find("video").size() > 0) {
+            $(".home1 .slick-mod .slick-current .m-show").find("video")[0].play();
+            $(".home1 .slick-mod .slick-current .m-show").find("video").bind("ended", function() {
+              $(".home1 .slick-mod").slick("slickPlay");
+            });
+          } else {
+            setTimeout(function() {
+              $(".home1 .slick-mod").slick("slickPlay");
+            }, 100)
+          }
+        })
+      }else{
+        $(".home1 .slick-mod").on("init", function(event, slick) {
+          //home1Flag = true;
+          if ($(".home1 .slick-mod .slick-current .p-show").find("video").size() > 0) {
+            $(".home1 .slick-mod .slick-current .p-show").find("video")[0].play();
+            $(".home1 .slick-mod .slick-current .p-show").find("video").bind("ended", function() {
+              $(".home1 .slick-mod").slick("slickPlay");
+            });
+          } else {
+            setTimeout(function() {
+              $(".home1 .slick-mod").slick("slickPlay");
+            }, 100)
+          }
+        })
+      }
+
+      $(".home1 .slick-mod").slick({
+        autoplay: false,
+        autoplaySpeed: 3000,
+        speed: 1500,
+        fade:true,
+        dots: true,
+        arrows: false,
+        cssEase: "cubic-bezier(0.5,0,0.3,1)",
+        pauseOnHover: false,
+        appendDots: ".home1 .nav"
+      });
+      $(".home1 .slick-mod").on("afterChange", function(event, slick, currentSlide) {
+        if ($(window).width() < 768) {
+          if ($(".home1 .slick-mod .slick-current .m-show").find("video").size() > 0) {
+            $(".home1 .slick-mod video").each(function() {
+              var $vd = $(this).get(0);
+              $vd.pause();
+            })
+            $(".home1 .slick-mod .slick-current .m-show").find("video")[0].play();
+            $(".home1 .slick-mod").slick("slickPause");
+            $(".home1 .slick-mod .slick-current .m-show").find("video").bind("ended", function() {
+              $(".home1 .slick-mod").slick("slickPlay");
+              setTimeout(function() {
+                $(".home1 .slick-mod").slick("slickNext");
+              }, 100)
+            });
+          } else {
+            $(".home1 .slick-mod video").each(function() {
+              var $vd = $(this).get(0);
+              $vd.pause();
+              $(".home1 .slick-mod").slick("slickPlay");
+            })
+          }
+        } else {
+          if ($(".home1 .slick-mod .slick-current .p-show").find("video").size() > 0) {
+            $(".home1 .slick-mod video").each(function() {
+              var $vd = $(this).get(0);
+              $vd.pause();
+            })
+            $(".home1 .slick-mod .slick-current .p-show").find("video")[0].play();
+            $(".home1 .slick-mod").slick("slickPause");
+            $(".home1 .slick-mod .slick-current .p-show").find("video").bind("ended", function() {
+              $(".home1 .slick-mod").slick("slickPlay");
+              setTimeout(function() {
+                $(".home1 .slick-mod").slick("slickNext");
+              }, 100)
+            });
+          } else {
+            $(".home1 .slick-mod video").each(function() {
+              var $vd = $(this).get(0);
+              $vd.pause();
+              $(".home1 .slick-mod").slick("slickPlay");
+            })
+          }
+        }
+      });
+    })
+  </script>
+
+  <script type="text/javascript" src="res2.wx.qq.com/open/js/jweixin-1.6.0.js"></script>
+  <script>
+    $(function(){
+      wx.config({
+        debug: false, // 开启调试模式,调用的所有api的返回值会在客户端alert出来，若要查看传入的参数，可以在pc端打开，参数信息会通过log打出，仅在pc端时才会打印。
+        appId: "wx5577f01a4c41ec62", // 必填，公众号的唯一标识
+        timestamp: "1711099284", // 必填，生成签名的时间戳
+        nonceStr: "OrvL39JQOYzu7zkN", // 必填，生成签名的随机串
+        signature: "0e65d41f68db10a46af6370e09c3354d5bdb99dc",// 必填，签名
+        jsApiList: [
+          'updateTimelineShareData',
+          'updateAppMessageShareData',
+
+        ] // 必填，需要使用的JS接口列表，所有JS接口列表见附录2
+      });
+      wx.error(function(res){
+        console.log("错误信息");
+        console.log(res);
+        console.log("错误信息");
+      });
+      wx.ready(function(){
+        var url      = location.href.split('#')[0];
+        var domain   = document.domain;
+        var url_type = location.protocol;
+        var img_url  = url_type + "//"+domain;
+        var img      = img_url +"Public/static/images/fakeimgs/icon1.png";
+        wx.checkJsApi({
+          jsApiList: ['updateTimelineShareData','updateAppMessageShareData'], // 需要检测的JS接口列表，所有JS接口列表见附录2,
+          success: function(res) {
+            console.log(res);
+          }
+        });
+
+        //分享
+        wx.updateAppMessageShareData({
+          title: "创旅丝路", // 分享标题
+          desc: "创旅丝路",
+          link: url,
+          imgUrl: img, // 分享图标
+          success: function () {
+
+          }
+        });
+        wx.updateTimelineShareData({
+          title: "创旅丝路", // 分享标题
+          desc: "创旅丝路",
+          link: url,
+          imgUrl: img, // 分享图标
+
+          trigger: function (res) {
+
+          },
+          success: function () {
+
+          },
+          cancel: function () {
+          }
+        });
+        //share(title, desc, link);
+      });
+      //分享
+
+    })
+  </script>
+</body>
+</html>
+<script>
+  var fontCfg = { p:'RcBXTdTZfrUdQUpm', fonts: [ { fontName: 'FZQKBYSJW' , fontFamily: ['fzqkbysjw'] } ] };
+  var myFont = new FTFont(fontCfg);
+</script>
+<script>
+  var _hmt = _hmt || [];
+  (function() {
+    var hm = document.createElement("script");
+    hm.src = "hm.baidu.com/hm.js";
+    var s = document.getElementsByTagName("script")[0];
+    s.parentNode.insertBefore(hm, s);
+  })();
+</script>
+<script>
+  var _hmt = _hmt || [];
+  (function() {
+    var hm = document.createElement("script");
+    hm.src = "hm.baidu.com/hm.js";
+    var s = document.getElementsByTagName("script")[0];
+    s.parentNode.insertBefore(hm, s);
+  })();
+</script>
+<script>
+  var _hmt = _hmt || [];
+  (function() {
+    var hm = document.createElement("script");
+    hm.src = "hm.baidu.com/hm.js";
+    var s = document.getElementsByTagName("script")[0];
+    s.parentNode.insertBefore(hm, s);
+  })();
+</script>

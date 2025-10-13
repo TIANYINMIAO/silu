@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="d5b33705-5558-4917-9a88-932e32b55728" name="更改" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="JavaScript File" />
+        <option value="CSS File" />
+        <option value="HTML File" />
+      </list>
+    </option>
+  </component>
+  <component name="MarkdownSettingsMigration">
+    <option name="stateVersion" value="1" />
+  </component>
+  <component name="ProjectId" id="2e2mIIFiJ6WbAvb4J27AS9PHwad" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "DefaultHtmlFileTemplate": "HTML File",
+    "RunOnceActivity.OpenProjectViewOnStart": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "WebServerToolWindowFactoryState": "false",
+    "last_opened_file_path": "F:/项目/丝路文化",
+    "list.type.of.created.stylesheet": "CSS",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "yarn",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration name="build" type="js.build_tools.npm" temporary="true" nameIsGenerated="true">
+      <package-json value="$PROJECT_DIR$/resources/ihchina/piyin/front/package.json" />
+      <command value="run" />
+      <scripts>
+        <script value="build" />
+      </scripts>
+      <node-interpreter value="project" />
+      <envs />
+      <method v="2" />
+    </configuration>
+    <configuration name="serve" type="js.build_tools.npm" temporary="true" nameIsGenerated="true">
+      <package-json value="$PROJECT_DIR$/resources/ihchina/piyin/front/package.json" />
+      <command value="run" />
+      <scripts>
+        <script value="serve" />
+      </scripts>
+      <node-interpreter value="project" />
+      <envs />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="npm.build" />
+        <item itemvalue="npm.serve" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="应用程序级" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="默认任务">
+      <changelist id="d5b33705-5558-4917-9a88-932e32b55728" name="更改" comment="" />
+      <created>1711110965261</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1711110965261</updated>
+      <workItem from="1711110966259" duration="1275000" />
+      <workItem from="1711112326728" duration="990000" />
+      <workItem from="1711116087605" duration="110000" />
+      <workItem from="1711130098567" duration="229000" />
+      <workItem from="1711155911207" duration="7675000" />
+      <workItem from="1711166462994" duration="1900000" />
+      <workItem from="1711168392761" duration="3696000" />
+      <workItem from="1711189986421" duration="618000" />
+      <workItem from="1711191501368" duration="13000" />
+      <workItem from="1711200613953" duration="1880000" />
+      <workItem from="1711202742399" duration="545000" />
+      <workItem from="1711204225695" duration="3519000" />
+      <workItem from="1711208519017" duration="206000" />
+      <workItem from="1711246767705" duration="55000" />
+      <workItem from="1711249090394" duration="3846000" />
+      <workItem from="1711254832631" duration="1098000" />
+      <workItem from="1711256002671" duration="602000" />
+      <workItem from="1711261353423" duration="1624000" />
+      <workItem from="1711263017571" duration="7133000" />
+      <workItem from="1711284739180" duration="2369000" />
+      <workItem from="1711354170154" duration="7693000" />
+      <workItem from="1711366709916" duration="608000" />
+      <workItem from="1711367692208" duration="32000" />
+      <workItem from="1711454762180" duration="38000" />
+      <workItem from="1711456678569" duration="35000" />
+      <workItem from="1711537022436" duration="9732000" />
+      <workItem from="1711614683303" duration="1066000" />
+      <workItem from="1711623914249" duration="6755000" />
+      <workItem from="1711632446340" duration="881000" />
+      <workItem from="1711680342224" duration="48000" />
+      <workItem from="1711681782130" duration="1928000" />
+      <workItem from="1711698314060" duration="17356000" />
+      <workItem from="1711777591487" duration="10581000" />
+      <workItem from="1711795260806" duration="7058000" />
+      <workItem from="1711852142664" duration="5380000" />
+      <workItem from="1711865816699" duration="26511000" />
+      <workItem from="1711957803215" duration="7968000" />
+      <workItem from="1712024469655" duration="850000" />
+      <workItem from="1712131830790" duration="3868000" />
+      <workItem from="1712150129108" duration="643000" />
+      <workItem from="1712211147327" duration="6430000" />
+      <workItem from="1712283692618" duration="12577000" />
+      <workItem from="1712309991610" duration="22000" />
+      <workItem from="1712310370997" duration="10517000" />
+      <workItem from="1712379357474" duration="8779000" />
+      <workItem from="1712407305855" duration="85000" />
+      <workItem from="1712410470451" duration="32000" />
+      <workItem from="1712410576161" duration="7000" />
+      <workItem from="1712411763836" duration="211000" />
+      <workItem from="1712456435267" duration="3974000" />
+      <workItem from="1712469933397" duration="7832000" />
+      <workItem from="1712482357591" duration="11982000" />
+      <workItem from="1712563592181" duration="6277000" />
+      <workItem from="1712711924454" duration="5318000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>

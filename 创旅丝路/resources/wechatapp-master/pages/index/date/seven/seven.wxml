@@ -1,0 +1,9 @@
+<view class="index">
+    <view class="head">
+        <view class="title">钟楼广场</view>
+        <view class="desc">钟楼广场是西安市的地标之一，是中国最大的钟楼广场之一。广场周围有许多商店、餐厅和咖啡馆，是西安市民和游客聚集的地方。
+广场中心有一座雕塑，是西安市的标志之一</view>
+
+        <canvas canvas-id="lineCanvas" disable-scroll="true" class="canvas" bindtouchstart="touchHandler"></canvas>
+            </view>
+</view>

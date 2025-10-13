@@ -1,0 +1,9 @@
+<view class="index">
+    <view class="head">
+        <view class="title">西安钟楼</view>
+        <view class="desc">西安钟楼建于明代，是中国古代建筑艺术的杰作之一，也是古代城市的标志性建筑之一。钟楼上有一口钟，每到整点时会敲响，声音清脆悦耳，远近闻名。
+登上西安钟楼，可以俯瞰整个钟楼广场及周边的古城风光，是欣赏西安古城风貌的绝佳地点。</view>
+
+        <canvas canvas-id="lineCanvas" disable-scroll="true" class="canvas" bindtouchstart="touchHandler"></canvas>
+            </view>
+</view>

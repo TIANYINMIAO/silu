@@ -1,0 +1,789 @@
+
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+  <meta name="renderer" content="webkit">
+  <meta name="author" content="http://www.fractal-technology.com">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="format-detection" content="telephone=no,email=no,adress=no">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+
+  <meta name="keywords" content="创旅丝路" />
+  <meta name="description" content="创旅丝路" />
+  <title>资讯 - 创旅丝路</title><link rel="stylesheet" type="text/css" href="Public/static/themes/css/jquery.mCustomScrollbar.css">
+  <link rel="stylesheet" type="text/css" href="Public/static/themes/css/jquery.fullPage.css">
+  <link rel="stylesheet" type="text/css" href="Public/static/themes/css/video-js.css">
+  <link rel="stylesheet" type="text/css" href="Public/static/themes/css/global.css">
+  <link rel="stylesheet" type="text/css" href="Public/static/themes/css/flex.css">
+  <link rel="stylesheet" type="text/css" href="Public/static/themes/css/page.css">
+  <link rel="stylesheet" type="text/css" href="Public/static/themes/css/lyc.css">
+  <link rel="stylesheet" href="Public/static/themes/css/jjl.css">
+  <script src="Public/static/themes/js/plugs/jquery.min.js"></script>
+  <script src="Public/static/themes/js/plugs/social-share.min.js"></script>
+  <script src="Public/static/themes/js/plugs/jquery.fullPage.min.js"></script>
+  <script src="Public/static/themes/js/plugs/jquery.placeholder.min.js"></script>
+  <script src="Public/static/themes/js/plugs/jquery.ba-throttle-debounce.min.js"></script>
+  <script src="Public/static/themes/js/plugs/jquery.mCustomScrollbar.concat.min.js"></script>
+  <script src="Public/static/themes/js/plugs/imagesloaded.pkgd.min_v3.2.0.js"></script>
+  <script src="Public/static/themes/js/plugs/masonry.pkgd.min.js"></script>
+  <script src="Public/static/themes/js/plugs/TweenMax.min.js"></script>
+  <script src="Public/static/themes/js/plugs/video.js"></script>
+  <script src="Public/static/themes/js/plugs/slick.js"></script>
+  <script src="Public/static/themes/js/plugs/xRoll.js"></script>
+  <script src="Public/static/themes/js/global.js"></script>
+  <script src="Public/static/themes/js/plugs/audio.js"></script>
+  <script src="Public/static/themes/laydate/laydate.js"></script>
+  <script type="text/javascript" src="https://cdn1.foundertype.com/webfont/js/ftfont-init.js"></script>
+
+  <script type="text/javascript">
+    $(function(){
+      $('.kf_search').focus(function(){
+        var placeholder = $(this).attr('placeholder');
+        var title_key = $(this).attr('title_key') ? $(this).attr('title_key') : '关键词';
+        if( placeholder == title_key || placeholder == 'search...' ){
+          $(this).attr('placeholder', '');
+        }else{
+          var val = $(this).val();
+          if (val == title_key || val == 'search...') {
+            $(this).val('');
+          }
+
+        }
+      });
+
+      $('.kf_search').blur(function(){
+        var val = $(this).val();
+        if( val == '' ){
+          if ( $(this).hasClass('kkword') ) {
+            $(this).val('search...');
+          }else{
+            var title_key = $(this).attr('title_key') ? $(this).attr('title_key') : '关键词';
+            $(this).attr('placeholder', title_key);
+          }
+
+        }
+      });
+    });
+  </script>
+</head>
+<body>
+<script>
+  $(function(){
+    $('.x-header .widget-area-edit-title,.x-header .widget-area-notice').remove();
+    $('.sidebar .widget-area-edit-bg,.sidebar .widget-area-edit-title').remove();
+    $('.x-footer .widget-area-edit-bg,.x-footer .widget-area-edit-title').remove();
+    $('.rightNav .widget-area-edit-bg,.rightNav .widget-area-edit-title').remove();
+    $('.x-footer div,.x-footer span').removeClass('widget-area').find('.widget-area-edit,.widget-area-notice').remove();
+    $('.sidebar div,.x-footer span').removeClass('widget-area').find('.widget-area-edit,.widget-area-notice').remove();
+  });
+
+</script>
+<style>
+  .x-header .widget-area-edit{display:none!important;}
+
+</style>
+<style>
+  .empty-data{ width:100%; font-size:25px; padding-top:8%; padding-bottom:8%; text-align: center;}
+  a{color:inherit;}
+</style>
+<div class="sidebar x-show">
+    <div><div class="sb-item">
+        <a  href="./news_2.html"  >
+            <div class="box">
+                <div class="ico"><img src="Uploads/Picture/2018/11/01/s5bdabd3fa22ca.png" alt=""></div>
+                <div class="txt middle"><div class="middle-cont">通知<br />
+                    公告</div></div>
+            </div>
+        </a>
+    </div>
+        <div class="sb-item">
+            <a  href="../backend/page/login/login.html"  >
+                <div class="box">
+                    <div class="ico"><img src="Uploads/Picture/2018/11/01/s5bdabd8ad3ba5.png" alt=""></div>
+                    <div class="txt middle"><div class="middle-cont">登录<br />
+                    </div></div>
+                </div>
+            </a>
+        </div>
+        <div class="sb-item">
+            <a  href="./tuji_list.html"  >
+                <div class="box">
+                    <div class="ico"><img src="Uploads/Picture/2018/11/01/s5bdabda3e0b89.png" alt=""></div>
+                    <div class="txt middle"><div class="middle-cont">图集</div></div>
+                </div>
+            </a>
+        </div>
+        <div class="sb-item">
+            <a  href="./video.html"  >
+                <div class="box">
+                    <div class="ico"><img src="Uploads/Picture/2018/11/01/s5bdabdbca4f5a.png" alt=""></div>
+                    <div class="txt middle"><div class="middle-cont">视频</div></div>
+                </div>
+            </a>
+        </div>
+        <div class="sb-item  sb-wx">
+            <div class="box">
+                <div class="ico"><img src="Uploads/Picture/2018/11/14/s5bebd173616a5.png" alt=""></div>
+                <div class="txt middle"><div class="middle-cont">微信<br />
+                    公众号</div></div>
+                <div class="pop"><img src="Uploads/Picture/2018/11/17/oQueF61lkFl-M4ANUlHlNkcPwuvw.jpg" alt="" class="img"></div>
+            </div>
+        </div>
+        <div class="sb-item js-gotop topping">
+            <a   href="javascript:;" >
+                <div class="box">
+                    <div class="ico"><img src="Uploads/Picture/2018/11/01/s5bdabe1324e28.png" alt=""></div>
+                    <div class="txt middle"><div class="middle-cont">回到<br />
+                        顶部</div></div>
+                </div>
+            </a>
+        </div></div>        </div>
+
+<div id="myalert" class="layer">
+  <div class="myalert">
+    <a href="javascript:;" onclick="myalert_hide();" class="guan"></a>
+    <div class="text">请输入关键字！</div>
+    <a><button class="button" id="my_ok" style="cursor:pointer ;opacity: 1;transform: translateY(0px);">确定</button></a>
+  </div>
+</div>
+<script>
+  function my_alert( title, url) {
+    $('#myalert').show();
+    $('#myalert .myalert div').html(title);
+    if(url){
+      $('#my_ok').click(function(){
+        window.location.href=url;
+      });
+    }else{
+      $('#my_ok').click(function(){
+        $('#myalert').hide();
+      });
+    }
+  }
+  function myalert_hide(){
+    $('#myalert').hide();
+  }
+</script>
+<div class="x-header  ">
+    <div class="menu-head">
+        <div class="logo" edit_params="width%3D50%26height%3D50%26backgroundColor%3D1%26unlimit%3D1%26title1Show%3D1%26title1Max%3D20%26title2Show%3D1%26title2Max%3D20%26showLink%3D1"><a  href="./index.html" target="_blank"  >
+            <img src="Uploads/Picture/2018/11/20/_.._logo_font20240405_uugai.com-d1202-17123090802422-removebg-preview.png" class="img" alt="" title=""/>
+        </a>
+            <a  href="./index.html">
+                <span class="txt"><span class="g_txt"></span> <span class="dot">创旅丝路</span> <span class="g_txt"></span></span>
+            </a></div>    <div class="menu-btn m-show"><span class="line"></span></div>
+    </div>
+    <div class="tools p-show">
+        <div class="search-trigger">
+            <div class="search-box">
+                <div class="search-txt"><input placeholder="search..." class="kkword kf_search" type="text"></div><button class="search-btn submit_base" type="submit">&#xe851;</button>
+            </div>
+        </div>
+
+        <style>
+            .share-item .wechat-qrcode, .share-item .code {padding-top: 10px;}
+
+            @media screen and (max-width: 750px) {
+                .share-item .wechat-qrcode, .share-item .code {padding-top: 0px;display: -ms-flexbox;display: flex;-webkit-box-align: center; align-items: center;-webkit-box-pack: center;
+                    -moz-justify-content: center;
+                    -webkit-justify-content: center;
+                    justify-content: center;}
+                .share-box .icon-wchat.show .wechat-qrcode {visibility: visible;opacity: 1; -webkit-transform: none;transform: none;}
+
+            }
+        </style>
+        <script>
+            $(function() {
+                $(".share-box .icon-wchat").on('click', function() {
+                    $(this).toggleClass("show");
+                });
+                $(".menu-btn").on('click', function() {
+                    $(".share-box .icon-wchat").removeClass("show");
+                });
+            });
+        </script>
+
+
+
+        <div class="calendar-box">
+            <span id="loginStatus"></span>
+            <span id="username"></span>
+            <a id="loginLink" href="../backend/page/login/login.html">登录</a>
+            <button id="logout" style="display: none;">退出</button>
+            <img class="w w_kf" src="Uploads/Picture/2021/04/06/s606c4418c77ba.png" alt="" title="">
+        </div>
+
+        <script>
+            document.addEventListener("DOMContentLoaded", function() {
+                // 使用fetch从后端获取用户信息
+                fetch('/backend/api/userinfo')
+                    .then(response => response.json())
+                    .then(data => {
+                        const usernameElement = document.getElementById('username');
+                        const loginLinkElement = document.getElementById('loginLink');
+                        const logoutButton = document.getElementById('logout');
+                        const loginStatusElement = document.getElementById('loginStatus');
+
+                        // 如果存在用户信息，则显示用户名，并显示退出按钮
+                        if (data && data.username) {
+                            usernameElement.textContent = data.username;
+                            loginStatusElement.textContent = '已登录';
+                            logoutButton.style.display = 'inline-block';
+                            loginLinkElement.style.display = 'none'; // 隐藏登录按钮
+                        } else {
+                            loginLinkElement.style.display = 'inline-block'; // 显示登录按钮
+                            loginStatusElement.textContent = '未登录'; // 显示未登录状态
+                        }
+
+                        // 注销功能
+                        logoutButton.addEventListener('click', function() {
+                            localStorage.removeItem('userInfo');
+                            window.location.href = '/backend/page/login/login.html';
+                        });
+                    })
+                    .catch(error => console.error('Error fetching user info:', error));
+            });
+        </script>
+    </div>
+    <div class="nav-mod">
+        <div class="search-box m-show">
+            <div class="search-txt"><div class="i"></div><input type="text" placeholder="search..." class="kkword1 kf_search"></div>
+            <button class="search-btn submit_base1" type="submit">搜索</button>
+        </div>
+        <ul class="nav-lv nav-lv1 clear">
+
+            <li   class="nav-item" >
+                <div class="nav-tit">
+                    <a class="nav-link"  href="./index.html">首页</a>
+                </div>
+            </li><li   class="nav-item" >
+            <div class="nav-tit">
+                <a class="nav-link"  href="./jigou.html">历史</a>
+            </div>
+        </li><li   class="nav-item" >
+            <div class="nav-tit">
+                <a class="nav-link"  href="./zhengce.html">政策</a>
+                <span class="arr"></span>        </div>
+            <div class="nav-lv nav-lv2">
+                <ul class="nav-grp">
+                    <li class="nav-item"><div class="nav-tit"><a class="nav-link" href="./news.html" >新闻动态</a></div></li><li class="nav-item"></li><li class="nav-item"><div class="nav-tit"><a class="nav-link" href="./news_2.html" >通知公告</a></div></li>             </ul>
+            </div>
+        </li><li   class="nav-item" >
+            <div class="nav-tit">
+                <a class="nav-link"  href="../ihchina/TourTemplate-master/show.html">旅游</a>
+            </div></li><li   class="nav-item" >
+            <div class="nav-tit">
+                <a class="nav-link"  href="./project.html">文创</a>
+                <span class="arr"></span>        </div>
+            <div class="nav-lv nav-lv2">
+                <ul class="nav-grp">
+                    <li class="nav-item"><div class="nav-tit"><a class="nav-link" href="./1.html" >戏曲</a></div></li><li class="nav-item"><div class="nav-tit"><a class="nav-link" href="./2.html" >影视</a></div></li><li class="nav-item"><div class="nav-tit"><a class="nav-link" href="./3.html" >舞蹈</a></div></li><li class="nav-item"><div class="nav-tit"><a class="nav-link" href="./4.html" >传统工艺</a></div></li>            </ul>
+            </div>        </li><li   class="nav-item" >
+
+            <div class="nav-tit">
+                <a class="nav-link"  href="./ziyuan.html">资源</a>
+                <span class="arr"></span>        </div>
+            <div class="nav-lv nav-lv2">
+                <ul class="nav-grp">
+                    <li class="nav-item"><div class="nav-tit"><a class="nav-link" href="./shenbaozhinan.html" >下载</a></div></li><li class="nav-item"><div class="nav-tit"><a class="nav-link" href="./video.html" >视频</a></div></li><li class="nav-item"><div class="nav-tit"><a class="nav-link" href="./tuji_list.html" >图集</a></div></li><li class="nav-item"><div class="nav-tit"><a class="nav-link" href=" http://localhost:8080" >H5赏析</a></div></li>             </ul>
+            </div>         </li><li   class="nav-item" >
+            <div class="nav-tit">
+                <a class="nav-link"  href="./luntan.html">论坛</a>
+                <span class="arr"></span>        </div>
+            <div class="nav-lv nav-lv2">
+                <ul class="nav-grp">
+                    <li class="nav-item"><div class="nav-tit"><a class="nav-link" href="./luntan.html" >论坛</a></div></li><li class="nav-item"><div class="nav-tit"><a class="nav-link" href="./xuekejianshe.html" >学科建设</a></div></li>             </ul>
+            </div>        </li><li   class="nav-item" >
+            <div class="nav-tit">
+                <a class="nav-link"  href="./guanyuwomeng.html">关于我们</a>
+                <span class="arr"></span>        </div>
+            <div class="nav-lv nav-lv2">
+                <ul class="nav-grp">
+                    <li class="nav-item"><div class="nav-tit"><a class="nav-link" href="./zhishichuang.html" >知识窗</a></div></li>             </ul>
+            </div>        </li>    </ul>
+
+        <div class="share-box social-share m-show" data-initialized="true">
+            <a href="#" class="social-share-icon share-item icon-wchat icon-wechat"></a>
+            <a href="#" class="social-share-icon share-item icon-sinawb icon-weibo"></a>
+        </div>
+
+    </div>
+</div>
+<script>
+    $(function(){
+        $(".submit_base").click(function () {
+            var kkword = $(".kkword").val().replace(/ /g,"$@*");
+            if(kkword == '' || kkword == "search..."){
+                my_alert("请输入搜索内容");return false;
+            }
+            window.location = "/search_result/keyword/"+kkword;
+        });
+        $(".submit_base1").click(function () {
+            var kkword = $(".kkword1").val().replace(/ /g,"$@*");
+            if(kkword == '' || kkword == "search..."){
+                my_alert("请输入搜索内容");return false;
+            }
+            window.location = "/search_result/keyword/"+kkword;
+        });
+
+        if($(window).width() <=750) {
+            $(".x-header").keyup(function(e){
+                if(e.keyCode === 13){
+                    $(".submit_base1").click();
+
+                }
+            });
+        }else{
+            $(".x-header").keyup(function(e){
+                if(e.keyCode === 13){
+                    $(".submit_base").click();
+
+                }
+            });
+        }
+        $(".x-container .result1").keyup(function(e){
+            if(e.keyCode === 13){
+                $("#submit").click();
+            }
+        });
+    });
+</script>
+<div class="x-container">
+  <div class="bread-mod p-show" style="z-index:9;">
+    <div class="x-wrap">
+      <div class="bread-item"><a href="/">首页</a></div>
+      <div class="bread-item"><a href="/zixun.html">资讯</a>  </div>    </div>
+  </div>
+
+  <div class="information1">
+    <div class="x-wrap">
+      <div class="t_head">
+        <div class="h30">资讯推介</div>				</div>
+
+      <div class="block-mod1 tab-mod" edit_params="category_id%3D8%26pagesize%3D4"><div class="tab-cont">
+        <div class="tab-item">
+          <div class="img">
+            <a href="/news_details/25712.html" target="_blank">
+              <img src="Uploads/Picture/丝绸之路/旅游/0da634d749b1c8c6b372ea89d1d1bcba.jpg" alt="" title="">
+              <div class="mask" style="background-image: url(Public/static/themes/image/opacity-10.png);"></div>
+            </a>
+          </div>
+        </div><div class="tab-item">
+        <div class="img">
+          <a href="/news_details/25707.html" target="_blank">
+            <img src="Uploads/Picture/丝绸之路/旅游/0da634d749b1c8c6b372ea89d1d1bcba.jpg" alt="" title="">
+            <div class="mask" style="background-image: url(Public/static/themes/image/opacity-10.png);"></div>
+          </a>
+        </div>
+      </div><div class="tab-item">
+        <div class="img">
+          <a href="/news_details/24957.html" target="_blank">
+            <img src="Uploads/Picture/丝绸之路/旅游/0da634d749b1c8c6b372ea89d1d1bcba.jpg" alt="" title="">
+            <div class="mask" style="background-image: url(Public/static/themes/image/opacity-10.png);"></div>
+          </a>
+        </div>
+      </div><div class="tab-item">
+        <div class="img">
+          <a href="/news_details/23988.html" target="_blank">
+            <img src="Uploads/Picture/丝绸之路/旅游/0da634d749b1c8c6b372ea89d1d1bcba.jpg" alt="" title="">
+            <div class="mask" style="background-image: url(Public/static/themes/image/opacity-10.png);"></div>
+          </a>
+        </div>
+      </div></div>
+        <div class="tab-bar">
+          <div class="tab-term">
+            <div class="h16"><a href="/news_details/25712.html" target="_blank" title="关于第六届丝绸之路（敦煌）国际文化博览会期间实施无线电管制的通告
+为保障第六届丝绸之路（敦煌）国际文化博览会的无线电频率使用安全，根据《中华人民共和国无线电管制规定》，敦煌市部分区域将在文博会期间实施无线电管制。管制区域内除无线电管理机构批准的无线电台（站）外，其他单位和个人必须遵守管制规定，落实管制措施。管制区域包括敦煌市区及其周边重要景点和设施。">习近平：把中国文明历史研究引向深入  增强历史自觉坚定文化自...</a></div>
+
+            <div class="cont">
+              <div class="p">关于第六届丝绸之路（敦煌）国际文化博览会期间实施无线电管制的通告
+为保障第六届丝绸之路（敦煌）国际文化博览会的无线电频率使用安全，根据《中华人民共和国无线电管制规定》，敦煌市部分区域将在文博会期间实施无线电管制。管制区域内除无线电管理机构批准的无线电台（站）外，其他单位和个人必须遵守管制规定，落实管制措施。管制区域包括敦煌市区及其周边重要景点和设施。</div>
+              <div class="date">2022.07.15</div>
+            </div>
+          </div><div class="tab-term">
+          <div class="h16"><a href="/news_details/25707.html" target="_blank" title="关于第六届丝绸之路（敦煌）国际文化博览会期间实施无线电管制的通告
+为保障第六届丝绸之路（敦煌）国际文化博览会的无线电频率使用安全，根据《中华人民共和国无线电管制规定》，敦煌市部分区域将在文博会期间实施无线电管制。管制区域内除无线电管理机构批准的无线电台（站）外，其他单位和个人必须遵守管制规定，落实管制措施。管制区域包括敦煌市区及其周边重要景点和设施。">关于第六届丝绸之路（敦煌）国际文化博览会期间实施无线电管制的通告
+为保障第六届丝绸之路（敦煌）国际文化博览会的无线电频率使用安全，根据《中华人民共和国无线电管制规定》，敦煌市部分区域将在文博会期间实施无线电管制。管制区域内除无线电管理机构批准的无线电台（站）外，其他单位和个人必须遵守管制规定，落实管制措施。管制区域包括敦煌市区及其周边重要景点和设施。</a></div>
+
+          <div class="cont">
+            <div class="p">关于第六届丝绸之路（敦煌）国际文化博览会期间实施无线电管制的通告
+为保障第六届丝绸之路（敦煌）国际文化博览会的无线电频率使用安全，根据《中华人民共和国无线电管制规定》，敦煌市部分区域将在文博会期间实施无线电管制。管制区域内除无线电管理机构批准的无线电台（站）外，其他单位和个人必须遵守管制规定，落实管制措施。管制区域包括敦煌市区及其周边重要景点和设施。</div>
+            <div class="date">2022.07.15</div>
+          </div>
+        </div><div class="tab-term">
+          <div class="h16"><a href="/news_details/24957.html" target="_blank" title="关于第六届丝绸之路（敦煌）国际文化博览会期间实施无线电管制的通告
+为保障第六届丝绸之路（敦煌）国际文化博览会的无线电频率使用安全，根据《中华人民共和国无线电管制规定》，敦煌市部分区域将在文博会期间实施无线电管制。管制区域内除无线电管理机构批准的无线电台（站）外，其他单位和个人必须遵守管制规定，落实管制措施。管制区域包括敦煌市区及其周边重要景点和设施。">关于第六届丝绸之路（敦煌）国际文化博览会期间实施无线电管制的通告
+为保障第六届丝绸之路（敦煌）国际文化博览会的无线电频率使用安全，根据《中华人民共和国无线电管制规定》，敦煌市部分区域将在文博会期间实施无线电管制。管制区域内除无线电管理机构批准的无线电台（站）外，其他单位和个人必须遵守管制规定，落实管制措施。管制区域包括敦煌市区及其周边重要景点和设施。</a></div>
+
+          <div class="cont">
+            <div class="p">关于第六届丝绸之路（敦煌）国际文化博览会期间实施无线电管制的通告
+为保障第六届丝绸之路（敦煌）国际文化博览会的无线电频率使用安全，根据《中华人民共和国无线电管制规定》，敦煌市部分区域将在文博会期间实施无线电管制。管制区域内除无线电管理机构批准的无线电台（站）外，其他单位和个人必须遵守管制规定，落实管制措施。管制区域包括敦煌市区及其周边重要景点和设施。</div>
+            <div class="date">2022.05.11</div>
+          </div>
+        </div><div class="tab-term">
+
+
+          <div class="cont">
+            <div class="p">关于第六届丝绸之路（敦煌）国际文化博览会期间实施无线电管制的通告
+为保障第六届丝绸之路（敦煌）国际文化博览会的无线电频率使用安全，根据《中华人民共和国无线电管制规定》，敦煌市部分区域将在文博会期间实施无线电管制。管制区域内除无线电管理机构批准的无线电台（站）外，其他单位和个人必须遵守管制规定，落实管制措施。管制区域包括敦煌市区及其周边重要景点和设施。</div>
+            <div class="date">2021.09.22</div>
+          </div>
+        </div></div></div>
+    </div>
+  </div>
+
+  <div class="information2">
+    <div class="x-wrap">
+      <div class="t_head">
+        <div class="h30">新闻动态</div>				</div>
+
+      <div class="block-mod2">
+        <div class="block-item">
+          <div class="title">
+            <div class="h24">
+              <div>要闻</div>							</div>
+            <div class="t_more w14"><a href="/yw_new.html">更多</a></div>						</div>
+          <div class="ul" edit_params="category_id%3D10%26pagesize%3D3%26prompt%3D3"><div class="li">
+            <div class="h16"><a title="关于第六届丝绸之路（敦煌）国际文化博览会期间实施无线电管制的通告
+为保障第六届丝绸之路（敦煌）国际文化博览会的无线电频率使用安全，根据《中华人民共和国无线电管制规定》，敦煌市部分区域将在文博会期间实施无线电管制。" href="/news_details/29047.html" target="_blank">关于第六届丝绸之路（敦煌）国际文化博览会期间实施无线电管制的通告
+为保障第六届丝绸之路（敦煌）国际文化博览会的无线电频率使用安全，根据《中华人民共和国无线电管制规定》，敦煌市部分区域将在文博会期间实施无线电管制。</a></div>
+            <div class="date">2024.03.15</div>
+          </div><div class="li">
+            <div class="h16"><a title="关于第六届丝绸之路（敦煌）国际文化博览会期间实施无线电管制的通告
+为保障第六届丝绸之路（敦煌）国际文化博览会的无线电频率使用安全，根据《中华人民共和国无线电管制规定》，敦煌市部分区域将在文博会期间实施无线电管制。" href="/news_details/29038.html" target="_blank">关于第六届丝绸之路（敦煌）国际文化博览会期间实施无线电管制的通告
+为保障第六届丝绸之路（敦煌）国际文化博览会的无线电频率使用安全，根据《中华人民共和国无线电管制规定》，敦煌市部分区域将在文博会期间实施无线电管制。</a></div>
+            <div class="date">2024.03.09</div>
+          </div></div>					</div>
+
+        <div class="block-item">
+          <div class="title">
+            <div class="h24">
+              <div>地方新闻</div>							</div>
+            <div class="t_more w14"><a href="/dfxw.html">更多</a></div>
+          </div>
+
+          <div class="ul" edit_params="category_id%3D11%26pagesize%3D3%26prompt%3D3"><div class="li">
+            <div class="h16"><a title="关于第六届丝绸之路（敦煌）国际文化博览会期间实施无线电管制的通告
+为保障第六届丝绸之路（敦煌）国际文化博览会的无线电频率使用安全，根据《中华人民共和国无线电管制规定》，敦煌市部分区域将在文博会期间实施无线电管制。" href="/news2_details/29069.html" target="_blank">关于第六届丝绸之路（敦煌）国际文化博览会期间实施无线电管制的通告
+为保障第六届丝绸之路（敦煌）国际文化博览会的无线电频率使用安全，根据《中华人民共和国无线电管制规定》，敦煌市部分区域将在文博会期间实施无线电管制。</a></div>
+            <div class="date">2024.03.22</div>
+          </div><div class="li">
+            <div class="h16"><a title="关于第六届丝绸之路（敦煌）国际文化博览会期间实施无线电管制的通告
+为保障第六届丝绸之路（敦煌）国际文化博览会的无线电频率使用安全，根据《中华人民共和国无线电管制规定》，敦煌市部分区域将在文博会期间实施无线电管制。" href="/news2_details/29060.html" target="_blank">关于第六届丝绸之路（敦煌）国际文化博览会期间实施无线电管制的通告
+为保障第六届丝绸之路（敦煌）国际文化博览会的无线电频率使用安全，根据《中华人民共和国无线电管制规定》，敦煌市部分区域将在文博会期间实施无线电管制。</a></div>
+            <div class="date">2024.03.21</div>
+          </div></div>					</div>
+      </div>
+
+      <div class="txtcenter">
+        <div class="t_more b16"><a href="/news.html">查看更多</a></div>				</div>
+    </div>
+  </div>
+
+  <div class="information3">
+    <div class="x-wrap">
+      <div class="t_head">
+        <div class="h30">专题报道</div>				</div>
+
+      <div class="block-mod3">
+        <div edit_params="category_id%3D12">
+          <div class="slick-mod">
+            <div class="slick-item">
+              <div class="img scaleimg"><a href="/news_1_details/20891.html" target="_blank"><img src="Uploads/Picture/丝绸之路/旅游/0da634d749b1c8c6b372ea89d1d1bcba.jpg" alt="" title="" ></a></div>
+              <div class="cont">
+                <div class="h16"><a href="/news_1_details/20891.html" target="_blank" title="">关于第六届丝绸之路（敦煌）国际文化博览会期间实施无线电管制的通告
+                  为保障第六届丝绸之路（敦煌）国际文化博览会的无线电频率使用安全，根据《中华人民共和国无线电管制规定》，敦煌市部分区域将在文博会期间实施无线电管制。管制区域内除无线电管理机构批准的无线电台（站）外，其他单位和个人必须遵守管制规定，落实管制措施。管制区域包括敦煌市区及其周边重要景点和设施。</a></div>
+                <div class="date">2020.06.01</div>
+              </div>
+            </div><div class="slick-item">
+            <div class="img scaleimg"><a href="/news_1_details/20817.html" target="_blank"><img src="Uploads/Picture/丝绸之路/旅游/0da634d749b1c8c6b372ea89d1d1bcba.jpg" alt="" title="" ></a></div>
+            <div class="cont">
+              <div class="h16"><a href="/news_1_details/20817.html" target="_blank" title="关于第六届丝绸之路（敦煌）国际文化博览会期间实施无线电管制的通告
+为保障第六届丝绸之路（敦煌）国际文化博览会的无线电频率使用安全，根据《中华人民共和国无线电管制规定》，敦煌市部分区域将在文博会期间实施无线电管制。管制区域内除无线电管理机构批准的无线电台（站）外，其他单位和个人必须遵守管制规定，落实管制措施。管制区域包括敦煌市区及其周边重要景点和设施。">关于第六届丝绸之路（敦煌）国际文化博览会期间实施无线电管制的通告
+为保障第六届丝绸之路（敦煌）国际文化博览会的无线电频率使用安全，根据《中华人民共和国无线电管制规定》，敦煌市部分区域将在文博会期间实施无线电管制。管制区域内除无线电管理机构批准的无线电台（站）外，其他单位和个人必须遵守管制规定，落实管制措施。管制区域包括敦煌市区及其周边重要景点和设施。</a></div>
+              <div class="date">2020.05.12</div>
+            </div>
+          </div><div class="slick-item">
+            <div class="img scaleimg"><a href="/news_1_details/20807.html" target="_blank"><img src="Uploads/Picture/丝绸之路/旅游/0da634d749b1c8c6b372ea89d1d1bcba.jpg" alt="" title="" ></a></div>
+            <div class="cont">
+              <div class="h16"><a href="/news_1_details/20807.html" target="_blank" title="关于第六届丝绸之路（敦煌）国际文化博览会期间实施无线电管制的通告
+为保障第六届丝绸之路（敦煌）国际文化博览会的无线电频率使用安全，根据《中华人民共和国无线电管制规定》，敦煌市部分区域将在文博会期间实施无线电管制。">关于第六届丝绸之路（敦煌）国际文化博览会期间实施无线电管制的通告
+为保障第六届丝绸之路（敦煌）国际文化博览会的无线电频率使用安全，根据《中华人民共和国无线电管制规定》，敦煌市部分区域将在文博会期间实施无线电管制。</a></div>
+              <div class="date">2020.05.08</div>
+            </div>
+          </div><div class="slick-item">
+            <div class="img scaleimg"><a href="/news_1_details/20804.html" target="_blank"><img src="Uploads/Picture/丝绸之路/旅游/0da634d749b1c8c6b372ea89d1d1bcba.jpg" alt="" title="" ></a></div>
+            <div class="cont">
+              <div class="h16"><a href="/news_1_details/20804.html" target="_blank" title="关于第六届丝绸之路（敦煌）国际文化博览会期间实施无线电管制的通告
+为保障第六届丝绸之路（敦煌）国际文化博览会的无线电频率使用安全，根据《中华人民共和国无线电管制规定》，敦煌市部分区域将在文博会期间实施无线电管制。">关于第六届丝绸之路（敦煌）国际文化博览会期间实施无线电管制的通告
+为保障第六届丝绸之路（敦煌）国际文化博览会的无线电频率使用安全，根据《中华人民共和国无线电管制规定》，敦煌市部分区域将在文博会期间实施无线电管制。</a></div>
+              <div class="date">2020.05.06</div>
+            </div>
+          </div><div class="slick-item">
+            <div class="img scaleimg"><a href="/news_1_details/20795.html" target="_blank"><img src="Uploads/Picture/丝绸之路/旅游/0da634d749b1c8c6b372ea89d1d1bcba.jpg" alt="" title="" ></a></div>
+            <div class="cont">
+              <div class="h16"><a href="/news_1_details/20795.html" target="_blank" title="关于第六届丝绸之路（敦煌）国际文化博览会期间实施无线电管制的通告
+为保障第六届丝绸之路（敦煌）国际文化博览会的无线电频率使用安全，根据《中华人民共和国无线电管制规定》，敦煌市部分区域将在文博会期间实施无线电管制。">关于第六届丝绸之路（敦煌）国际文化博览会期间实施无线电管制的通告
+为保障第六届丝绸之路（敦煌）国际文化博览会的无线电频率使用安全，根据《中华人民共和国无线电管制规定》，敦煌市部分区域将在文博会期间实施无线电管制。</a></div>
+              <div class="date">2020.04.29</div>
+            </div>
+          </div><div class="slick-item">
+            <div class="img scaleimg"><a href="/news_1_details/20586.html" target="_blank"><img src="Uploads/Picture/丝绸之路/旅游/0da634d749b1c8c6b372ea89d1d1bcba.jpg" alt="" title="" ></a></div>
+            <div class="cont">
+              <div class="h16"><a href="/news_1_details/20586.html" target="_blank" title="关于第六届丝绸之路（敦煌）国际文化博览会期间实施无线电管制的通告
+为保障第六届丝绸之路（敦煌）国际文化博览会的无线电频率使用安全，根据《中华人民共和国无线电管制规定》，敦煌市部分区域将在文博会期间实施无线电管制。">关于第六届丝绸之路（敦煌）国际文化博览会期间实施无线电管制的通告
+为保障第六届丝绸之路（敦煌）国际文化博览会的无线电频率使用安全，根据《中华人民共和国无线电管制规定》，敦煌市部分区域将在文博会期间实施无线电管制。</a></div>
+              <div class="date">2020.02.12</div>
+            </div>
+          </div><div class="slick-item">
+            <div class="img scaleimg"><a href="/news_1_details/19424.html" target="_blank"><img src="Uploads/Picture/丝绸之路/旅游/0da634d749b1c8c6b372ea89d1d1bcba.jpg" alt="" title="" ></a></div>
+            <div class="cont">
+              <div class="h16"><a href="/news_1_details/19424.html" target="_blank" title="关于第六届丝绸之路（敦煌）国际文化博览会期间实施无线电管制的通告
+为保障第六届丝绸之路（敦煌）国际文化博览会的无线电频率使用安全，根据《中华人民共和国无线电管制规定》，敦煌市部分区域将在文博会期间实施无线电管制。">关于第六届丝绸之路（敦煌）国际文化博览会期间实施无线电管制的通告
+为保障第六届丝绸之路（敦煌）国际文化博览会的无线电频率使用安全，根据《中华人民共和国无线电管制规定》，敦煌市部分区域将在文博会期间实施无线电管制。</a></div>
+              <div class="date">2019.12.06</div>
+            </div>
+          </div><div class="slick-item">
+            <div class="img scaleimg"><a href="/news_1_details/19391.html" target="_blank"><img src="Uploads/Picture/丝绸之路/旅游/0da634d749b1c8c6b372ea89d1d1bcba.jpg" alt="" title="" ></a></div>
+            <div class="cont">
+              <div class="h16"><a href="/news_1_details/19391.html" target="_blank" title="关于第六届丝绸之路（敦煌）国际文化博览会期间实施无线电管制的通告
+为保障第六届丝绸之路（敦煌）国际文化博览会的无线电频率使用安全，根据《中华人民共和国无线电管制规定》，敦煌市部分区域将在文博会期间实施无线电管制。 ">关于第六届丝绸之路（敦煌）国际文化博览会期间实施无线电管制的通告
+为保障第六届丝绸之路（敦煌）国际文化博览会的无线电频率使用安全，根据《中华人民共和国无线电管制规定》，敦煌市部分区域将在文博会期间实施无线电管制。 </a></div>
+              <div class="date">2019.11.28</div>
+            </div>
+          </div><div class="slick-item">
+            <div class="img scaleimg"><a href="/news_1_details/19351.html" target="_blank"><img src="Uploads/Picture/丝绸之路/旅游/0da634d749b1c8c6b372ea89d1d1bcba.jpg" alt="" title="" ></a></div>
+            <div class="cont">
+              <div class="h16"><a href="/news_1_details/19351.html" target="_blank" title="关于第六届丝绸之路（敦煌）国际文化博览会期间实施无线电管制的通告
+为保障第六届丝绸之路（敦煌）国际文化博览会的无线电频率使用安全，根据《中华人民共和国无线电管制规定》，敦煌市部分区域将在文博会期间实施无线电管制。">关于第六届丝绸之路（敦煌）国际文化博览会期间实施无线电管制的通告
+为保障第六届丝绸之路（敦煌）国际文化博览会的无线电频率使用安全，根据《中华人民共和国无线电管制规定》，敦煌市部分区域将在文博会期间实施无线电管制。</a></div>
+              <div class="date">2019.11.20</div>
+            </div>
+          </div><div class="slick-item">
+            <div class="img scaleimg"><a href="/news_1_details/18983.html" target="_blank"><img src="Uploads/Picture/丝绸之路/旅游/0da634d749b1c8c6b372ea89d1d1bcba.jpg" alt="" title="" ></a></div>
+            <div class="cont">
+              <div class="h16"><a href="/news_1_details/18983.html" target="_blank" title="关于第六届丝绸之路（敦煌）国际文化博览会期间实施无线电管制的通告
+为保障第六届丝绸之路（敦煌）国际文化博览会的无线电频率使用安全，根据《中华人民共和国无线电管制规定》，敦煌市部分区域将在文博会期间实施无线电管制。">关于第六届丝绸之路（敦煌）国际文化博览会期间实施无线电管制的通告
+为保障第六届丝绸之路（敦煌）国际文化博览会的无线电频率使用安全，根据《中华人民共和国无线电管制规定》，敦煌市部分区域将在文博会期间实施无线电管制。</a></div>
+              <div class="date">2019.08.05</div>
+            </div>
+          </div><div class="slick-item">
+            <div class="img scaleimg"><a href="/news_1_details/18975.html" target="_blank"><img src="Uploads/Picture/丝绸之路/旅游/0da634d749b1c8c6b372ea89d1d1bcba.jpg" alt="" title="" ></a></div>
+            <div class="cont">
+              <div class="h16"><a href="/news_1_details/18975.html" target="_blank" title="“关于第六届丝绸之路（敦煌）国际文化博览会期间实施无线电管制的通告
+为保障第六届丝绸之路（敦煌）国际文化博览会的无线电频率使用安全，根据《中华人民共和国无线电管制规定》，敦煌市部分区域将在文博会期间实施无线电管制。 ">“关于第六届丝绸之路（敦煌）国际文化博览会期间实施无线电管制的通告
+为保障第六届丝绸之路（敦煌）国际文化博览会的无线电频率使用安全，根据《中华人民共和国无线电管制规定》，敦煌市部分区域将在文博会期间实施无线电管制。 </a></div>
+              <div class="date">2019.08.02</div>
+            </div>
+          </div><div class="slick-item">
+            <div class="img scaleimg"><a href="/news_1_details/18967.html" target="_blank"><img src="Uploads/Picture/丝绸之路/旅游/0da634d749b1c8c6b372ea89d1d1bcba.jpg" alt="" title="" ></a></div>
+            <div class="cont">
+              <div class="h16"><a href="/news_1_details/18967.html" target="_blank" title="关于第六届丝绸之路（敦煌）国际文化博览会期间实施无线电管制的通告
+为保障第六届丝绸之路（敦煌）国际文化博览会的无线电频率使用安全，根据《中华人民共和国无线电管制规定》，敦煌市部分区域将在文博会期间实施无线电管制。">关于第六届丝绸之路（敦煌）国际文化博览会期间实施无线电管制的通告
+为保障第六届丝绸之路（敦煌）国际文化博览会的无线电频率使用安全，根据《中华人民共和国无线电管制规定》，敦煌市部分区域将在文博会期间实施无线电管制。</a></div>
+              <div class="date">2019.07.30</div>
+            </div>
+          </div><div class="slick-item">
+            <div class="img scaleimg"><a href="/news_1_details/18946.html" target="_blank"><img src="Uploads/Picture/丝绸之路/旅游/0da634d749b1c8c6b372ea89d1d1bcba.jpg" alt="" title="" ></a></div>
+            <div class="cont">
+              <div class="h16"><a href="/news_1_details/18946.html" target="_blank" title="关于第六届丝绸之路（敦煌）国际文化博览会期间实施无线电管制的通告
+为保障第六届丝绸之路（敦煌）国际文化博览会的无线电频率使用安全，根据《中华人民共和国无线电管制规定》，敦煌市部分区域将在文博会期间实施无线电管制。">关于第六届丝绸之路（敦煌）国际文化博览会期间实施无线电管制的通告
+为保障第六届丝绸之路（敦煌）国际文化博览会的无线电频率使用安全，根据《中华人民共和国无线电管制规定》，敦煌市部分区域将在文博会期间实施无线电管制。</a></div>
+              <div class="date">2019.07.23</div>
+            </div>
+          </div><div class="slick-item">
+            <div class="img scaleimg"><a href="/news_1_details/18848.html" target="_blank"><img src="Uploads/Picture/丝绸之路/旅游/0da634d749b1c8c6b372ea89d1d1bcba.jpg" alt="" title="" ></a></div>
+            <div class="cont">
+              <div class="h16"><a href="/news_1_details/18848.html" target="_blank" title="关于第六届丝绸之路（敦煌）国际文化博览会期间实施无线电管制的通告
+为保障第六届丝绸之路（敦煌）国际文化博览会的无线电频率使用安全，根据《中华人民共和国无线电管制规定》，敦煌市部分区域将在文博会期间实施无线电管制。">关于第六届丝绸之路（敦煌）国际文化博览会期间实施无线电管制的通告
+为保障第六届丝绸之路（敦煌）国际文化博览会的无线电频率使用安全，根据《中华人民共和国无线电管制规定》，敦煌市部分区域将在文博会期间实施无线电管制。</a></div>
+              <div class="date">2019.06.17</div>
+            </div>
+          </div><div class="slick-item">
+            <div class="img scaleimg"><a href="/news_1_details/18813.html" target="_blank"><img src="Uploads/Picture/丝绸之路/旅游/0da634d749b1c8c6b372ea89d1d1bcba.jpg" alt="" title="" ></a></div>
+            <div class="cont">
+              <div class="h16"><a href="/news_1_details/18813.html" target="_blank" title="中华优秀传统文化传承发展工程支持项目《非遗公开课》生动开讲
+——品味中国非遗 领略东方智慧">关于第六届丝绸之路（敦煌）国际文化博览会期间实施无线电管制的通告
+为保障第六届丝绸之路（敦煌）国际文化博览会的无线电频率使用安全，根据《中华人民共和国无线电管制规定》，敦煌市部分区域将在文博会期间实施无线电管制。</a></div>
+              <div class="date">2019.06.12</div>
+            </div>
+          </div><div class="slick-item">
+            <div class="img scaleimg"><a href="/news_1_details/18701.html" target="_blank"><img src="Uploads/Picture/丝绸之路/旅游/0da634d749b1c8c6b372ea89d1d1bcba.jpg" alt="" title="" ></a></div>
+
+          </div><div class="slick-item">
+            <div class="img scaleimg"><a href="/news_1_details/18619.html" target="_blank"><img src="Uploads/Picture/丝绸之路/旅游/0da634d749b1c8c6b372ea89d1d1bcba.jpg" alt="" title="" ></a></div>
+
+          </div></div></div>
+        <div class="slick-nav"></div>
+      </div>
+
+      <div class="txtcenter">
+        <div class="t_more b16"><a href="/news_1.html">查看更多</a></div>				</div>
+    </div>
+  </div>
+
+  <div class="information4">
+    <div class="x-wrap">
+      <div class="t_head">
+        <div class="h30">通知公告</div>				</div>
+      <div edit_params="category_id%3D13%26pagesize%3D3%26prompt%3D3">
+        <div class="block-mod4">
+          <div class="block-item">
+            <div class="h16"><a href="/news_2_details/29068.html" target="_blank" title="关于第六届丝绸之路（敦煌）国际文化博览会期间实施无线电管制的通告
+为保障第六届丝绸之路（敦煌）国际文化博览会的无线电频率使用安全，根据《中华人民共和国无线电管制规定》，敦煌市部分区域将在文博会期间实施无线电管制。">关于第六届丝绸之路（敦煌）国际文化博览会期间实施无线电管制的通告
+为保障第六届丝绸之路（敦煌）国际文化博览会的无线电频率使用安全，根据《中华人民共和国无线电管制规定》，敦煌市部分区域将在文博会期间实施无线电管制。</a></div>
+            <div class="p"></div>
+            <div class="date">2024.03.22</div>
+          </div><div class="block-item">
+          <div class="h16"><a href="/news_2_details/29008.html" target="_blank" title="关于第六届丝绸之路（敦煌）国际文化博览会期间实施无线电管制的通告
+为保障第六届丝绸之路（敦煌）国际文化博览会的无线电频率使用安全，根据《中华人民共和国无线电管制规定》，敦煌市部分区域将在文博会期间实施无线电管制。">关于第六届丝绸之路（敦煌）国际文化博览会期间实施无线电管制的通告
+为保障第六届丝绸之路（敦煌）国际文化博览会的无线电频率使用安全，根据《中华人民共和国无线电管制规定》，敦煌市部分区域将在文博会期间实施无线电管制。</a></div>
+          <div class="p">公示期自即日起20日。</div>
+          <div class="date">2024.02.23</div>
+        </div><div class="block-item">
+          <div class="h16"><a href="/news_2_details/29001.html" target="_blank" title="关于第六届丝绸之路（敦煌）国际文化博览会期间实施无线电管制的通告
+为保障第六届丝绸之路（敦煌）国际文化博览会的无线电频率使用安全，根据《中华人民共和国无线电管制规定》，敦煌市部分区域将在文博会期间实施无线电管制。">关于第六届丝绸之路（敦煌）国际文化博览会期间实施无线电管制的通告
+为保障第六届丝绸之路（敦煌）国际文化博览会的无线电频率使用安全，根据《中华人民共和国无线电管制规定》，敦煌市部分区域将在文博会期间实施无线电管制。</a></div>
+          <div class="p">根据文化和旅游部春节活动有关部署，在各省级文化和旅游行政部门申报推荐的基础上，我部研究确定了2024年春节“村晚”示范展示点名单，现予公布。</div>
+          <div class="date">2024.02.01</div>
+        </div></div></div>				<div class="txtcenter">
+      <div class="t_more b16"><a href="/news_2.html">查看更多</a></div>				</div>
+    </div>
+  </div>
+</div>
+<script>
+  $(function(){
+    $('.block-mod1 .tab-term').on('mouseenter', function(){
+      $(this).triggerHandler('click');
+    });
+
+    $('.block-mod3 .slick-mod').slick({
+      autoplay: true,
+      slidesToScroll: 3,
+      slidesToShow: 3,
+      responsive: [
+        {
+          breakpoint: 751,
+          settings: {
+            slidesToScroll: 1,
+            slidesToShow: 1
+          }
+        }
+      ]
+    });
+
+  });
+</script>
+
+<div class="x-footer  ">
+  <div class="about-site ">
+    <div class="x-wrap">
+      <div edit_params="title1Show%3D1%26title1Max%3D20%26showLink%3D1%26tabs%3D5"><div class="link">
+          </div>
+  </div>
+
+  <div class="slot">
+
+  </div>
+
+</div>
+<script type="text/javascript" src="https://res2.wx.qq.com/open/js/jweixin-1.6.0.js"></script>
+<script>
+  $(function(){
+    wx.config({
+      debug: false, // 开启调试模式,调用的所有api的返回值会在客户端alert出来，若要查看传入的参数，可以在pc端打开，参数信息会通过log打出，仅在pc端时才会打印。
+      appId: "wx5577f01a4c41ec62", // 必填，公众号的唯一标识
+      timestamp: "1711159317", // 必填，生成签名的时间戳
+      nonceStr: "4TGlGlOcMdEARITi", // 必填，生成签名的随机串
+      signature: "1c9cdfd6c954102f0846863b2672b4ffb1f3578f",// 必填，签名
+      jsApiList: [
+        'updateTimelineShareData',
+        'updateAppMessageShareData',
+
+      ] // 必填，需要使用的JS接口列表，所有JS接口列表见附录2
+    });
+    wx.error(function(res){
+      console.log("错误信息");
+      console.log(res);
+      console.log("错误信息");
+    });
+    wx.ready(function(){
+      var url      = location.href.split('#')[0];
+      var domain   = document.domain;
+      var url_type = location.protocol;
+      var img_url  = url_type + "//"+domain;
+      var img      = img_url +"Public/static/images/fakeimgs/icon1.png";
+      wx.checkJsApi({
+        jsApiList: ['updateTimelineShareData','updateAppMessageShareData'], // 需要检测的JS接口列表，所有JS接口列表见附录2,
+        success: function(res) {
+          console.log(res);
+        }
+      });
+
+      //分享
+      wx.updateAppMessageShareData({
+        title: "资讯", // 分享标题
+        desc: "创旅丝路",
+        link: url,
+        imgUrl: img, // 分享图标
+        success: function () {
+
+        }
+      });
+      wx.updateTimelineShareData({
+        title: "资讯", // 分享标题
+        desc: "创旅丝路",
+        link: url,
+        imgUrl: img, // 分享图标
+
+        trigger: function (res) {
+
+        },
+        success: function () {
+
+        },
+        cancel: function () {
+        }
+      });
+      //share(title, desc, link);
+    });
+    //分享
+
+  })
+</script></body>
+</html>
+<script>
+  var fontCfg = { p:'RcBXTdTZfrUdQUpm', fonts: [ { fontName: 'FZQKBYSJW' , fontFamily: ['fzqkbysjw'] } ] };
+  var myFont = new FTFont(fontCfg);
+</script>
+<script>
+  var _hmt = _hmt || [];
+  (function() {
+    var hm = document.createElement("script");
+    hm.src = "https://hm.baidu.com/hm.js?48f745cc9872cc90f47b2b33eaa85e45";
+    var s = document.getElementsByTagName("script")[0];
+    s.parentNode.insertBefore(hm, s);
+  })();
+</script>
+<script>
+  var _hmt = _hmt || [];
+  (function() {
+    var hm = document.createElement("script");
+    hm.src = "https://hm.baidu.com/hm.js?af2ca88e2c7a0d358a5a1130270ea7cf";
+    var s = document.getElementsByTagName("script")[0];
+    s.parentNode.insertBefore(hm, s);
+  })();
+</script>
+
+<script>
+  var _hmt = _hmt || [];
+  (function() {
+    var hm = document.createElement("script");
+    hm.src = "https://hm.baidu.com/hm.js?e6bb642ef6aa358c8b7d9673479f38c7";
+    var s = document.getElementsByTagName("script")[0];
+    s.parentNode.insertBefore(hm, s);
+  })();
+</script>

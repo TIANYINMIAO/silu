@@ -1,0 +1,8 @@
+<view class="index">
+    <view class="head">
+        <view class="title">大唐芙蓉园</view>
+        <view class="desc">大唐芙蓉园是为了弘扬唐文化而建造的，园内有大量的唐代建筑、雕塑和景点，如芙蓉湖、慈恩寺、唐诗长廊等。
+大唐芙蓉园以唐代文化为主题，游客可以穿越时空，感受唐代的文化氛围，领略唐代风采。</view>
+    </view>
+        <canvas canvas-id="lineCanvas" disable-scroll="true" class="canvas" bindtouchstart="touchHandler"></canvas>
+</view>
